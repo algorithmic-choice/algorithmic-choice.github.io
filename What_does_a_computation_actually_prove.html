@@ -1,21 +1,22 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>What does a computation actually prove?</title>
-<meta name="description" content="Paper 2 by Nuño Valenzuela Alonso: formal characterization of strict dominance under partial evidence in finite MIN/MAX evaluation expressions, with implications for epistemology and Responsible AI.">
-<meta name="author" content="Nuño Valenzuela Alonso">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://algorithmic-choice.github.io/What_does_a_computation_actually_prove.html">
-<meta property="og:type" content="article">
-<meta property="og:title" content="What does a computation actually prove? From algorithmic choice to formal ethical certification">
-<meta property="og:description" content="From observed algorithmic selection to what partial evidence can mathematically establish.">
-<meta property="og:url" content="https://algorithmic-choice.github.io/What_does_a_computation_actually_prove.html">
-<meta name="citation_title" content="What does a computation actually prove? From algorithmic choice to formal ethical certification">
-<meta name="citation_author" content="Valenzuela Alonso, Nuño">
-<meta name="citation_doi" content="10.5281/zenodo.23955960">
-<meta name="citation_pdf_url" content="https://algorithmic-choice.github.io/What_does_a_computation_actually_prove_nuno_valenzuela_1192026.pdf">
+<meta content="Paper 2 by Nuño Valenzuela Alonso: formal characterization of strict dominance under partial evidence in finite MIN/MAX evaluation expressions, with implications for epistemology and Responsible AI." name="description"/>
+<meta content="Nuño Valenzuela Alonso" name="author"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://algorithmic-choice.github.io/What_does_a_computation_actually_prove.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="What does a computation actually prove? From algorithmic choice to formal ethical certification" property="og:title"/>
+<meta content="From observed algorithmic selection to what partial evidence can mathematically establish." property="og:description"/>
+<meta content="https://algorithmic-choice.github.io/What_does_a_computation_actually_prove.html" property="og:url"/>
+<meta content="What does a computation actually prove? From algorithmic choice to formal ethical certification" name="citation_title"/>
+<meta content="Valenzuela Alonso, Nuño" name="citation_author"/>
+<meta content="10.5281/zenodo.23955960" name="citation_doi"/>
+<meta content="https://algorithmic-choice.github.io/What_does_a_computation_actually_prove_nuno_valenzuela_1192026.pdf" name="citation_pdf_url"/>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ScholarlyArticle","name":"What does a computation actually prove? From algorithmic choice to formal ethical certification","headline":"What does a computation actually prove?","author":{"@type":"Person","name":"Nuño Valenzuela Alonso","sameAs":"https://orcid.org/0009-0001-6897-3912"},"identifier":"https://doi.org/10.5281/zenodo.23955960","url":"https://algorithmic-choice.github.io/What_does_a_computation_actually_prove.html","inLanguage":"en","datePublished":"2026-11-04","isAccessibleForFree":true,"encoding":{"@type":"MediaObject","contentUrl":"https://algorithmic-choice.github.io/What_does_a_computation_actually_prove_nuno_valenzuela_1192026.pdf","encodingFormat":"application/pdf"},"isPartOf":{"@type":"CreativeWorkSeries","name":"Algorithmic Choice research"},"citation":"https://doi.org/10.5281/zenodo.23647211","description":"An exact characterization of strict dominance under partial evidence for finite MIN/MAX expressions under independent-interval uncertainty, including shared variables."}
 </script>
@@ -374,13 +375,23 @@ nav a{color:var(--violet-dark)} nav a:hover{text-decoration:underline} .paper-li
 .back-link a:hover {color:var(--violet-hover);}
 @media (max-width:650px){.paper-nav .container{gap:8px 16px}.paper-nav a{font-size:14px}}
 </style>
-</head>
-<body>
+<style>.rcdp-global-nav{background:#f4effa;padding:12px max(16px,calc((100% - 1080px)/2));display:flex;flex-wrap:wrap;gap:8px 15px;font:600 14px/1.6 system-ui,sans-serif;border-bottom:1px solid #c8b6dd}.rcdp-global-nav a{color:#49326e;padding:5px}.rcdp-gigante{border-left:5px solid #72539c}.rcdp-gigante .notice{padding:14px;background:#f7f2fa}</style><style>
+.rcdp-sitebar{font:600 15px/1.55 system-ui,sans-serif;background:#f5f0fa;color:#302448;border-bottom:1px solid #c9b9db;padding:14px 22px}
+.rcdp-sitebar-inner{max-width:1120px;margin:auto}.rcdp-sitebar nav{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:8px 0}
+.rcdp-sitebar a,.rcdp-footer-links a{display:inline-block;padding:7px 11px;border:1px solid #c9b9db;border-radius:8px;color:#43296f;background:#fff;text-decoration:none}
+.rcdp-sitebar a:hover,.rcdp-footer-links a:hover{background:#e6d9f4;text-decoration:underline}
+.rcdp-sitebar a:focus-visible,.rcdp-footer-links a:focus-visible{outline:3px solid #a36212;outline-offset:3px}
+.rcdp-sitebar a[aria-current="page"]{background:#56358a;color:#fff;border-color:#56358a}
+.rcdp-sitebar .label{font-weight:700;margin-right:5px}.rcdp-sitebar .subnav{border-top:1px solid #d7cce5;margin-top:7px}
+.rcdp-footer-links{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0;font:600 14px/1.5 system-ui,sans-serif}
+@media(prefers-color-scheme:dark){.rcdp-sitebar{background:#2b2337;color:#f3ebfa;border-color:#625073}.rcdp-sitebar a,.rcdp-footer-links a{background:#382b49;color:#f6eaff;border-color:#76638b}.rcdp-sitebar a:hover,.rcdp-footer-links a:hover{background:#4e3b67}}
+</style><link href="https://algorithmic-choice.github.io/What_does_a_computation_actually_prove.html" hreflang="en" rel="alternate"/><link href="https://algorithmic-choice.github.io/es/index.html" hreflang="es" rel="alternate"/><link href="https://algorithmic-choice.github.io/ru/index.html" hreflang="ru" rel="alternate"/><link href="https://algorithmic-choice.github.io/zh/index.html" hreflang="zh-CN" rel="alternate"/></head>
+<body><div class="rcdp-sitebar"><div class="rcdp-sitebar-inner"><nav aria-label="Choose a language"><span class="label">Language / Idioma:</span><a href="index.html" hreflang="en" lang="en">English</a><a href="es/index.html" hreflang="es" lang="es">Español</a><a href="ru/index.html" hreflang="ru" lang="ru">Русский</a><a href="zh/index.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></nav><nav aria-label="Research navigation" class="subnav"><span class="label">Explore:</span><a href="index.html">Paper 1</a><a href="What_does_a_computation_actually_prove.html">Paper 2</a><a href="An_Empirical_Demonstration_of_the_Limits_of_Algorithmic_Selection.html">Paper 3</a><a href="index.html#rcdp-gigante">GIGANTE</a><a href="index.html#abstract">Abstract</a><a href="index.html#research-questions">Research questions</a><a href="index.html#scientific-conclusion">Conclusions</a><a href="index.html#publication">Publication</a></nav></div></div>
 <header><div class="container">
 <div class="eyebrow">Algorithmic Choice · Scientific Research · Paper 2</div>
 <h1>What does a computation actually prove?</h1>
 <p class="subtitle">From algorithmic choice to formal ethical certification</p>
-<div class="author"><strong>Nuño Valenzuela Alonso</strong><br>Researcher in Algorithmic Decision-Making and Formal Methods<br><a href="https://orcid.org/0009-0001-6897-3912">ORCID 0009-0001-6897-3912</a></div>
+<div class="author"><strong>Nuño Valenzuela Alonso</strong><br/>Researcher in Algorithmic Decision-Making and Formal Methods<br/><a href="https://orcid.org/0009-0001-6897-3912">ORCID 0009-0001-6897-3912</a></div>
 <p class="back-link"><a href="./">← Read Paper 1: What does an algorithmic choice demonstrate?</a></p>
 </div></header>
 <nav aria-label="Main navigation" class="paper-nav"><div class="container">
@@ -407,7 +418,7 @@ nav a{color:var(--violet-dark)} nav a:hover{text-decoration:underline} .paper-li
 <section id="results"><h2>Main scientific results</h2>
 <h3>Theorem 1 — Strict dominance under partial evidence</h3>
 <p>Under H1, for finite MIN/MAX expressions, strict superiority of <em>b</em> over <em>a</em> in all completions compatible with evidence <em>E</em> holds if and only if the exact lower extremum of <em>b</em> exceeds the exact upper extremum of <em>a</em>.</p>
-<div class="scientific-formula"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mo>[</mo><mo>∀</mo><mi>γ</mi><mo>∈</mo><mi mathvariant="normal">Compat</mi><mo>(</mo><mi>E</mi><mo>)</mo><mo>:</mo><msub><mi>V</mi><mi>γ</mi></msub><mo>(</mo><mi>b</mi><mo>)</mo><mo>&gt;</mo><msub><mi>V</mi><mi>γ</mi></msub><mo>(</mo><mi>a</mi><mo>)</mo><mo>]</mo><mo>⇔</mo><msub><mi>L</mi><mi>E</mi></msub><mo>(</mo><mi>b</mi><mo>)</mo><mo>&gt;</mo><msub><mi>U</mi><mi>E</mi></msub><mo>(</mo><mi>a</mi><mo>)</mo></mrow></math></div>
+<div class="scientific-formula"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>[</mo><mo>∀</mo><mi>γ</mi><mo>∈</mo><mi mathvariant="normal">Compat</mi><mo>(</mo><mi>E</mi><mo>)</mo><mo>:</mo><msub><mi>V</mi><mi>γ</mi></msub><mo>(</mo><mi>b</mi><mo>)</mo><mo>&gt;</mo><msub><mi>V</mi><mi>γ</mi></msub><mo>(</mo><mi>a</mi><mo>)</mo><mo>]</mo><mo>⇔</mo><msub><mi>L</mi><mi>E</mi></msub><mo>(</mo><mi>b</mi><mo>)</mo><mo>&gt;</mo><msub><mi>U</mi><mi>E</mi></msub><mo>(</mo><mi>a</mi><mo>)</mo></mrow></math></div>
 <p class="formula-caption">Theorem 1 · Necessary and sufficient characterization under H1</p>
 <p>The sufficiency of separating valid bounds is classical. The converse in the declared MIN/MAX model uses a common compatible completion and does not require disjoint subtrees. The paper does not claim historical priority over equivalent algebraic characterizations.</p>
 <h3>Other formal results</h3><ul class="result-list">
@@ -421,7 +432,7 @@ nav a{color:var(--violet-dark)} nav a:hover{text-decoration:underline} .paper-li
 <p>These questions explain the mathematical result, the role of shared variables, and the difference between proof and certification.</p>
 <details class="research-accordion"><summary><span class="question-number">01</span><span>When can partial evidence prove strict superiority?</span></summary><div class="accordion-content"><p>Under the declared finite MIN/MAX model and H1, exact lower and upper extrema provide a necessary and sufficient test for strict dominance in all compatible completions. The condition is semantic; its satisfaction does not automatically certify an implementation.</p></div></details>
 <details class="research-accordion"><summary><span class="question-number">02</span><span>Why do shared variables matter in the proof?</span></summary><div class="accordion-content"><p>The lower extremum of one expression and the upper extremum of another may be attained in different assignments. Lemma 4 constructs one common compatible completion using threshold clipping, preserving the identity of shared variables and showing why non-separation defeats universal strict dominance.</p></div></details>
-<details class="research-accordion"><summary><span class="question-number">03</span><span>What is established by the twelve-leaf example?</span></summary><div class="accordion-content"><p>Five observed leaves establish strict superiority in the specified tree. Removing any one observation permits both favorable and unfavorable compatible completions. This demonstrates inclusion-minimality of that evidence set, not global minimality across all possible certificates.</p><div class="scientific-formula"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>L</mi><msup><mi>E</mi><mo>+</mo></msup></msub><mo>(</mo><msub><mi>a</mi><mn>5</mn></msub><mo>)</mo><mo>=</mo><mn>0.95</mn><mo>&gt;</mo><mo>−</mo><mn>0.30</mn><mo>=</mo><msub><mi>U</mi><msup><mi>E</mi><mo>+</mo></msup></msub><mo>(</mo><msub><mi>a</mi><mn>0</mn></msub><mo>)</mo></mrow></math></div></div></details>
+<details class="research-accordion"><summary><span class="question-number">03</span><span>What is established by the twelve-leaf example?</span></summary><div class="accordion-content"><p>Five observed leaves establish strict superiority in the specified tree. Removing any one observation permits both favorable and unfavorable compatible completions. This demonstrates inclusion-minimality of that evidence set, not global minimality across all possible certificates.</p><div class="scientific-formula"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>L</mi><msup><mi>E</mi><mo>+</mo></msup></msub><mo>(</mo><msub><mi>a</mi><mn>5</mn></msub><mo>)</mo><mo>=</mo><mn>0.95</mn><mo>&gt;</mo><mo>−</mo><mn>0.30</mn><mo>=</mo><msub><mi>U</mi><msup><mi>E</mi><mo>+</mo></msup></msub><mo>(</mo><msub><mi>a</mi><mn>0</mn></msub><mo>)</mo></mrow></math></div></div></details>
 <details class="research-accordion"><summary><span class="question-number">04</span><span>What separates mathematical proof from computational certification?</span></summary><div class="accordion-content"><p>Theorem 1 characterizes a mathematical property. A software certificate requires separate evidence of soundness, provenance, admissibility, and correct correspondence with the declared comparison standard. The paper does not claim that any particular implementation has been formally verified.</p></div></details>
 </section>
 <section id="implications"><h2>Epistemic and ethical implications</h2>
@@ -429,16 +440,16 @@ nav a{color:var(--violet-dark)} nav a:hover{text-decoration:underline} .paper-li
 <p class="meta-line">Applications to formal verification, UCT/PUCT audits, and Responsible AI are discussed conditionally; the paper does not establish regulatory compliance or general algorithmic correctness.</p>
 </section>
 <section id="publication"><h2>Scientific publication</h2><h3>What does a computation actually prove?</h3>
-<p class="metadata"><strong>Author:</strong> Nuño Valenzuela Alonso<br><strong>Publication:</strong> Preprint · November 2026 · 58 pages<br><strong>DOI:</strong> <a href="https://doi.org/10.5281/zenodo.23955960">10.5281/zenodo.23955960</a><br><strong>License:</strong> CC BY 4.0</p>
-<a class="button" href="What_does_a_computation_actually_prove_nuno_valenzuela_1192026.pdf" download="What_does_a_computation_actually_prove_nuno_valenzuela_1192026.pdf" target="_blank" rel="noopener">Read full scientific paper (PDF)</a>
-<a class="button secondary" href="https://doi.org/10.5281/zenodo.23955960" target="_blank" rel="noopener noreferrer">View on Zenodo</a>
-<a class="button secondary" href="https://www.researchgate.net/publication/417647344_What_does_a_Computation_actually_Prove_From_Algorithmic_Choice_to_Formal_Ethical_Certification" target="_blank" rel="noopener noreferrer">View on ResearchGate</a>
-<h3>Full paper</h3><iframe class="viewer" src="What_does_a_computation_actually_prove_nuno_valenzuela_1192026.pdf#view=FitH" title="Paper 2 full scientific paper PDF" loading="lazy"></iframe>
+<p class="metadata"><strong>Author:</strong> Nuño Valenzuela Alonso<br/><strong>Publication:</strong> Preprint · November 2026 · 58 pages<br/><strong>DOI:</strong> <a href="https://doi.org/10.5281/zenodo.23955960">10.5281/zenodo.23955960</a><br/><strong>License:</strong> CC BY 4.0</p>
+<a class="button" download="What_does_a_computation_actually_prove_nuno_valenzuela_1192026.pdf" href="What_does_a_computation_actually_prove_nuno_valenzuela_1192026.pdf" rel="noopener" target="_blank">Read full scientific paper (PDF)</a>
+<a class="button secondary" href="https://doi.org/10.5281/zenodo.23955960" rel="noopener noreferrer" target="_blank">View on Zenodo</a>
+<a class="button secondary" href="https://www.researchgate.net/publication/417647344_What_does_a_Computation_actually_Prove_From_Algorithmic_Choice_to_Formal_Ethical_Certification" rel="noopener noreferrer" target="_blank">View on ResearchGate</a>
+<h3>Full paper</h3><iframe class="viewer" loading="lazy" src="What_does_a_computation_actually_prove_nuno_valenzuela_1192026.pdf#view=FitH" title="Paper 2 full scientific paper PDF"></iframe>
 <p class="metadata">If the embedded viewer is unavailable, open the PDF above or use the Zenodo publication link. The local PDF requires <code>What_does_a_computation_actually_prove_nuno_valenzuela_1192026.pdf</code> in the same GitHub repository folder as this HTML file.</p>
 </section>
 <section><h2>Read the empirical study</h2><p><strong>Paper 3</strong> examines archived UCT/PUCT selections, exact MIN/MAX gaps, and a five-observation certificate with a constructive non-identifiability witness.</p><a class="button secondary" href="An_Empirical_Demonstration_of_the_Limits_of_Algorithmic_Selection.html">Read Paper 3 — What does empirical evidence demonstrate about algorithmic choice?</a></section>
 <section><h2>Research continuity</h2><p><strong>Paper 1</strong> examines what cannot be inferred from an observed algorithmic selection alone. <strong>Paper 2</strong> asks what partial evidence can positively determine, under explicit mathematical assumptions.</p><a class="button secondary" href="/">Read Paper 1: What does an algorithmic choice demonstrate?</a></section>
 <section><h2>Research keywords</h2><p class="keywords">Algorithmic choice · Partial evidence · MIN/MAX evaluation · Exact semantic extrema · Strict dominance · Demonstrated preference · Formal verification · Computational epistemology · Responsible AI · Ethical justification</p></section>
-</main>
-<footer><strong>Algorithmic Choice</strong><br>Nuño Valenzuela Alonso · 2026<br><a href="/">Read Paper 1</a> · <a href="https://doi.org/10.5281/zenodo.23955960">Paper 2 DOI</a></footer>
+<section class="rcdp-gigante"><h2>Subsequent GIGANTE research</h2><p>Later RC–DP research examines the adequacy of observations and representations, exact source-to-claim correspondence, and the distinction between computational justification and human authorization. These later developments do not alter the original publication or its historical verification status.</p><p><a href="index.html#rcdp-gigante">Read the research extension on Paper 1</a>.</p></section></main>
+<footer><strong>Algorithmic Choice</strong><br/>Nuño Valenzuela Alonso · 2026<br/><a href="/">Read Paper 1</a> · <a href="https://doi.org/10.5281/zenodo.23955960">Paper 2 DOI</a><nav aria-label="Footer languages and papers" class="rcdp-footer-links"><a href="index.html" lang="en">English</a><a href="es/index.html" lang="es">Español</a><a href="ru/index.html" lang="ru">Русский</a><a href="zh/index.html" lang="zh-CN">简体中文</a><a href="What_does_a_computation_actually_prove.html">Paper 2</a><a href="An_Empirical_Demonstration_of_the_Limits_of_Algorithmic_Selection.html">Paper 3</a><a href="index.html#rcdp-gigante">GIGANTE</a></nav></footer>
 </body></html>
