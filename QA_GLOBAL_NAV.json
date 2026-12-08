@@ -1,0 +1,239 @@
+{
+  "pages": [
+    {
+      "page": "tractatus.html",
+      "language": "en",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "es/tractatus.html",
+      "language": "es",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "ru/tractatus.html",
+      "language": "ru",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "zh/tractatus.html",
+      "language": "zh",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "An_Empirical_Demonstration_of_the_Limits_of_Algorithmic_Selection.html",
+      "language": "en",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "What_does_a_computation_actually_prove.html",
+      "language": "en",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "es/biblioteca-investigacion.html",
+      "language": "es",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "es/demostraciones-lean.html",
+      "language": "es",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "es/filosofia.html",
+      "language": "es",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "es/formulas.html",
+      "language": "es",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "es/index.html",
+      "language": "es",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "es/reglamento-ia-ue.html",
+      "language": "es",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "es/teoria-matematica.html",
+      "language": "es",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "index.html",
+      "language": "en",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "logico-philosophicus.html",
+      "language": "en",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "ru/dokazatelstva-lean.html",
+      "language": "ru",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "ru/filosofiya.html",
+      "language": "ru",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "ru/formuly.html",
+      "language": "ru",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "ru/index.html",
+      "language": "ru",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "ru/matematicheskaya-teoriya.html",
+      "language": "ru",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "ru/nauchnaya-biblioteka.html",
+      "language": "ru",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "ru/ob-akte-es-ob-ii.html",
+      "language": "ru",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "zh/gongshi.html",
+      "language": "zh",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "zh/guanyu-oumeng-rengong-zhineng-faan.html",
+      "language": "zh",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "zh/index.html",
+      "language": "zh",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "zh/lean-zhengming.html",
+      "language": "zh",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "zh/shuxue-lilun.html",
+      "language": "zh",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "zh/yanjiu-wenku.html",
+      "language": "zh",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    },
+    {
+      "page": "zh/zhexue.html",
+      "language": "zh",
+      "main_nav_links": 5,
+      "selector_destinations": 3,
+      "original_images_preserved": true,
+      "lean_blocks_preserved": true
+    }
+  ],
+  "broken_main_nav_or_selector_routes": [],
+  "browser_visual_validation": "not performed",
+  "public_HTTP": "not performed"
+}
