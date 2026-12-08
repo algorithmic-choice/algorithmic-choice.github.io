@@ -1,0 +1,39 @@
+{
+  "checks": [
+    {
+      "file": "index.html",
+      "footer_count": 1,
+      "logico_tab": true,
+      "embedded_figures": 2,
+      "lean_blocks": 2,
+      "new_human_chapter": false
+    },
+    {
+      "file": "What_does_a_computation_actually_prove.html",
+      "footer_count": 1,
+      "logico_tab": true,
+      "embedded_figures": 1,
+      "lean_blocks": 2,
+      "new_human_chapter": false
+    },
+    {
+      "file": "An_Empirical_Demonstration_of_the_Limits_of_Algorithmic_Selection.html",
+      "footer_count": 1,
+      "logico_tab": true,
+      "embedded_figures": 1,
+      "lean_blocks": 2,
+      "new_human_chapter": false
+    },
+    {
+      "file": "logico-philosophicus.html",
+      "footer_count": 1,
+      "logico_tab": true,
+      "embedded_figures": 4,
+      "lean_blocks": 0,
+      "new_human_chapter": true
+    }
+  ],
+  "broken_local_links": [],
+  "external_urls": "NOT HTTP VERIFIED",
+  "scope": "Only new end chapter added to Logico-Philosophicus; existing source files unchanged"
+}

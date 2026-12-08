@@ -1,0 +1,45 @@
+[
+  {
+    "page": "index.html",
+    "source_original": "index_EN_GIGANTE_MULTILINGUAL_READY_FOR_REVIEW.html",
+    "original_publication_section_restored": true,
+    "original_links": [
+      "https://doi.org/10.5281/zenodo.23647211",
+      "https://zenodo.org/records/23647211"
+    ],
+    "pdf_viewer_restored": true,
+    "pdf_filename_referenced": [],
+    "original_pdf_bytes_available_in_package": false,
+    "lean_and_figures_unchanged": true
+  },
+  {
+    "page": "What_does_a_computation_actually_prove.html",
+    "source_original": "What_does_a_computation_actually_prove.html",
+    "original_publication_section_restored": true,
+    "original_links": [
+      "What_does_a_computation_actually_prove_nuno_valenzuela_1192026.pdf",
+      "https://doi.org/10.5281/zenodo.23955960"
+    ],
+    "pdf_viewer_restored": true,
+    "pdf_filename_referenced": [
+      "What_does_a_computation_actually_prove_nuno_valenzuela_1192026.pdf"
+    ],
+    "original_pdf_bytes_available_in_package": false,
+    "lean_and_figures_unchanged": true
+  },
+  {
+    "page": "An_Empirical_Demonstration_of_the_Limits_of_Algorithmic_Selection.html",
+    "source_original": "An_Empirical_Demonstration_of_the_Limits_of_Algorithmic_Selection.html",
+    "original_publication_section_restored": true,
+    "original_links": [
+      "What_Does_Empirical_Evidence_Demonstrate_About_Algorithmic_Choice_nuno_valenzuela_doi_24090756.pdf",
+      "https://doi.org/10.5281/zenodo.24090756"
+    ],
+    "pdf_viewer_restored": true,
+    "pdf_filename_referenced": [
+      "What_Does_Empirical_Evidence_Demonstrate_About_Algorithmic_Choice_nuno_valenzuela_doi_24090756.pdf"
+    ],
+    "original_pdf_bytes_available_in_package": false,
+    "lean_and_figures_unchanged": true
+  }
+]
