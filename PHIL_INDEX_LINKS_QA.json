@@ -1,0 +1,36 @@
+[
+  {
+    "file": "index.html",
+    "added": [
+      [
+        "PhilArchive",
+        "https://philarchive.org/rec/VALWDA-2"
+      ],
+      [
+        "PhilPapers",
+        "https://philpapers.org/rec/VALWDA-2"
+      ]
+    ],
+    "original_pdf_and_zenodo_unchanged": true
+  },
+  {
+    "file": "What_does_a_computation_actually_prove.html",
+    "added": [
+      [
+        "PhilArchive",
+        "https://philarchive.org/rec/VALWDA-3"
+      ]
+    ],
+    "original_pdf_and_zenodo_unchanged": true
+  },
+  {
+    "file": "An_Empirical_Demonstration_of_the_Limits_of_Algorithmic_Selection.html",
+    "added": [
+      [
+        "PhilPapers",
+        "https://philpapers.org/rec/VALWDE"
+      ]
+    ],
+    "original_pdf_and_zenodo_unchanged": true
+  }
+]
