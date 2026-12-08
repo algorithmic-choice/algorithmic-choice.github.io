@@ -1,0 +1,1 @@
+Only headings, introductions, source labels and button captions in the three English papers were revised for academic clarity. Original Lean code blocks, SHA-256 metadata, filenames and downloadable files were not changed. The Logico-Philosophicus page and other pages are retained. No new Lean compilation or browser test was performed.

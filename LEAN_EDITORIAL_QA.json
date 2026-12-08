@@ -1,0 +1,29 @@
+[
+  {
+    "file": "index.html",
+    "heading": "Formal Foundations and Reproducible Proofs",
+    "source_blocks_unchanged": 2,
+    "original_code_sha256": [
+      "b6603fd5dc8af5d0dd1dc6dc428901f8a447a6121fdfb2296a792c1eb6ac33c6",
+      "b3c9e45490dcb0b791c0425334dd34dd59d05cfdf528b01f24054039b08a3a17"
+    ]
+  },
+  {
+    "file": "What_does_a_computation_actually_prove.html",
+    "heading": "Mathematical Proofs and Reproducibility",
+    "source_blocks_unchanged": 2,
+    "original_code_sha256": [
+      "3b94a4da3bfcbf9143d4165388fb02be7e0e9353bb1869086c156bca299f16ef",
+      "bc8b517e3c25865d475dca6b37940103579f2d569b172db2c2b58273ebd8d8b1"
+    ]
+  },
+  {
+    "file": "An_Empirical_Demonstration_of_the_Limits_of_Algorithmic_Selection.html",
+    "heading": "Formal Countermodels and Evidential Limits",
+    "source_blocks_unchanged": 2,
+    "original_code_sha256": [
+      "b6603fd5dc8af5d0dd1dc6dc428901f8a447a6121fdfb2296a792c1eb6ac33c6",
+      "bc8b517e3c25865d475dca6b37940103579f2d569b172db2c2b58273ebd8d8b1"
+    ]
+  }
+]
