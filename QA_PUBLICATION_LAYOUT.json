@@ -1,0 +1,43 @@
+[
+  {
+    "page": "index.html",
+    "publication_buttons": [
+      "Read full paper (PDF)",
+      "Zenodo / DOI",
+      "PhilArchive",
+      "PhilPapers",
+      "ResearchGate",
+      "Zenodo / DOI"
+    ],
+    "pdf_viewer_preserved": true,
+    "images_preserved": true,
+    "lean_preserved": true,
+    "sha256": "346bd9acbf9e1a8f9ba1b093e41407eaf3b1dd5e09b6c6e5256a8a2f5fdf26dd"
+  },
+  {
+    "page": "What_does_a_computation_actually_prove.html",
+    "publication_buttons": [
+      "Read full paper (PDF)",
+      "Zenodo / DOI",
+      "PhilArchive",
+      "ResearchGate"
+    ],
+    "pdf_viewer_preserved": true,
+    "images_preserved": true,
+    "lean_preserved": true,
+    "sha256": "a9f6be01f3678dc69daa7282972178ad72a1d2f6222f87771e348e2927b5d474"
+  },
+  {
+    "page": "An_Empirical_Demonstration_of_the_Limits_of_Algorithmic_Selection.html",
+    "publication_buttons": [
+      "Read full paper (PDF)",
+      "Zenodo / DOI",
+      "PhilPapers",
+      "ResearchGate"
+    ],
+    "pdf_viewer_preserved": true,
+    "images_preserved": true,
+    "lean_preserved": true,
+    "sha256": "c2286eb09481e29cff622fd4a1185b38e74ef7c24ee05e820a97f87369302127"
+  }
+]
