@@ -1,0 +1,423 @@
+
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Tractatus de Electione Algorithmica | RC–DP | Nuño Valenzuela Alonso</title>
+
+<meta name="description" content="Mathematical, logical and philosophical foundations of algorithmic choice, demonstrated preference, formal verification in Lean and human sovereignty over artificial intelligence.">
+
+<meta name="author" content="Nuño Valenzuela Alonso">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+<link rel="canonical" href="https://algorithmic-choice.github.io/tractatus-algorithmic-choice/">
+
+<!-- Open Graph -->
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tractatus de Electione Algorithmica">
+<meta property="og:description" content="Resolved Comparison and Demonstrated Preference. Mathematical, logical and philosophical research by Nuño Valenzuela Alonso.">
+<meta property="og:url" content="https://algorithmic-choice.github.io/tractatus-algorithmic-choice/">
+<meta property="og:site_name" content="Algorithmic Choice">
+<meta property="og:locale" content="en_GB">
+
+<!-- Twitter Cards -->
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Tractatus de Electione Algorithmica">
+<meta name="twitter:description" content="Mathematical, logical and philosophical foundations of algorithmic choice and demonstrated preference.">
+
+<!-- Schema.org -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://algorithmic-choice.github.io/tractatus-algorithmic-choice/#author",
+      "name": "Nuño Valenzuela Alonso"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://algorithmic-choice.github.io/#website",
+      "url": "https://algorithmic-choice.github.io/",
+      "name": "Algorithmic Choice",
+      "inLanguage": "en-GB",
+      "publisher": {
+        "@id": "https://algorithmic-choice.github.io/tractatus-algorithmic-choice/#author"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://algorithmic-choice.github.io/tractatus-algorithmic-choice/#webpage",
+      "url": "https://algorithmic-choice.github.io/tractatus-algorithmic-choice/",
+      "name": "Tractatus de Electione Algorithmica",
+      "alternateName": "Resolved Comparison and Demonstrated Preference",
+      "description": "Mathematical, logical and philosophical foundations of algorithmic choice, demonstrated preference, formal verification and human sovereignty.",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@id": "https://algorithmic-choice.github.io/#website"
+      },
+      "author": {
+        "@id": "https://algorithmic-choice.github.io/tractatus-algorithmic-choice/#author"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Algorithmic Choice"
+        },
+        {
+          "@type": "Thing",
+          "name": "Resolved Comparison and Demonstrated Preference"
+        },
+        {
+          "@type": "Thing",
+          "name": "Formal Verification"
+        },
+        {
+          "@type": "Thing",
+          "name": "Mathematical Logic"
+        },
+        {
+          "@type": "Thing",
+          "name": "Epistemology"
+        },
+        {
+          "@type": "Thing",
+          "name": "Human Sovereignty"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://algorithmic-choice.github.io/tractatus-algorithmic-choice/#contents"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://algorithmic-choice.github.io/tractatus-algorithmic-choice/#contents",
+      "name": "Tractatus — Table of Contents",
+      "numberOfItems": 4,
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "WebPage",
+            "name": "Mathematical Foundations and Formal Verification of Algorithmic Choice",
+            "url": "https://algorithmic-choice.github.io/tractatus-algorithmic-choice/formal-verification/"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "WebPage",
+            "name": "The Mathematical Theory of Algorithmic Choice and Demonstrated Preference",
+            "url": "https://algorithmic-choice.github.io/tractatus-algorithmic-choice/mathematical-theory/"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "WebPage",
+            "name": "The Logical and Philosophical Foundations of Algorithmic Choice",
+            "url": "https://algorithmic-choice.github.io/tractatus-algorithmic-choice/logic-and-philosophy/"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "WebPage",
+            "name": "Artificial Intelligence and Human Sovereignty",
+            "url": "https://algorithmic-choice.github.io/tractatus-algorithmic-choice/ai-and-human-sovereignty/"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+:root {
+    --violet: #513477;
+    --text: #252525;
+    --line: #ded7e6;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: white;
+    color: var(--text);
+    font-family: "Times New Roman", Times, serif;
+    line-height: 1.65;
+}
+
+header {
+    border-top: 6px solid var(--violet);
+    text-align: center;
+    padding: 55px 24px 35px;
+}
+
+.identity {
+    color: var(--violet);
+    letter-spacing: 5px;
+    font-size: 16px;
+}
+
+h1 {
+    color: var(--violet);
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: normal;
+    letter-spacing: 4px;
+    margin: 20px 0 0;
+}
+
+.latin-title {
+    color: var(--violet);
+    font-size: 30px;
+    font-style: italic;
+    margin: 0 0 24px;
+}
+
+.framework {
+    font-size: 20px;
+    color: var(--violet);
+}
+
+.subtitle {
+    max-width: 760px;
+    margin: 16px auto;
+    font-size: 20px;
+}
+
+.author {
+    margin-top: 24px;
+    font-size: 19px;
+}
+
+main {
+    max-width: 960px;
+    margin: auto;
+    padding: 15px 25px 60px;
+}
+
+h2 {
+    color: var(--violet);
+    font-weight: normal;
+    font-size: 27px;
+    border-bottom: 1px solid var(--violet);
+    padding-bottom: 12px;
+}
+
+.contents {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.chapter {
+    display: block;
+    text-decoration: none;
+    color: var(--text);
+    border-bottom: 1px solid var(--line);
+    padding: 24px 0;
+}
+
+.chapter h3 {
+    color: var(--violet);
+    font-weight: normal;
+    font-size: 24px;
+    margin: 0 0 8px;
+}
+
+.chapter p {
+    margin: 0;
+    font-size: 18px;
+}
+
+.chapter:hover h3 {
+    text-decoration: underline;
+}
+
+.chapter:focus-visible {
+    outline: 2px solid var(--violet);
+    outline-offset: 5px;
+}
+
+footer {
+    background: var(--violet);
+    color: white;
+    padding: 25px;
+    text-align: center;
+    font-size: 15px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+footer a {
+    color: white;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding-top: 35px;
+    }
+
+    .latin-title {
+        font-size: 25px;
+    }
+
+    .chapter h3 {
+        font-size: 21px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="identity">RC–DP</div>
+
+    <h1>TRACTATUS</h1>
+
+    <p class="latin-title" lang="la">
+        De Electione Algorithmica
+    </p>
+
+    <p class="framework">
+        Resolved Comparison and Demonstrated Preference
+    </p>
+
+    <p class="subtitle">
+        Mathematical, Logical and Philosophical
+        Foundations of Algorithmic Choice
+    </p>
+
+    <p class="author">
+        Nuño Valenzuela Alonso
+    </p>
+
+</header>
+
+<main>
+
+<nav aria-labelledby="contents">
+
+    <h2 id="contents">Contents</h2>
+
+    <ol class="contents">
+
+        <li>
+            <a class="chapter"
+               href="./formal-verification/">
+
+                <h3>I. Formal Verification</h3>
+
+                <p>
+                    Mathematical foundations and formal
+                    verification of algorithmic choice.
+                    Formal proofs, Lean declarations,
+                    countermodels, verification methodology
+                    and the scope of demonstrated results.
+                </p>
+
+            </a>
+        </li>
+
+        <li>
+            <a class="chapter"
+               href="./mathematical-theory/">
+
+                <h3>II. Mathematical Theory</h3>
+
+                <p>
+                    The mathematical theory of algorithmic
+                    choice and demonstrated preference.
+                    Definitions, equations, theorems,
+                    lemmas, corollaries, evidential
+                    sufficiency and MIN/MAX analysis.
+                </p>
+
+            </a>
+        </li>
+
+        <li>
+            <a class="chapter"
+               href="./logic-and-philosophy/">
+
+                <h3>III. Logic and Philosophy</h3>
+
+                <p>
+                    The logical and philosophical
+                    foundations of algorithmic choice.
+                    Epistemology, evidence, demonstrated
+                    preference, truth, uncertainty and
+                    the limits of computational
+                    justification.
+                </p>
+
+            </a>
+        </li>
+
+        <li>
+            <a class="chapter"
+               href="./ai-and-human-sovereignty/">
+
+                <h3>
+                    IV. Artificial Intelligence
+                    and Human Sovereignty
+                </h3>
+
+                <p>
+                    Computational justification, human
+                    authorisation, the limits of
+                    algorithmic authority and the
+                    implications of formal research
+                    for responsible artificial intelligence
+                    and the European AI Act.
+                </p>
+
+            </a>
+        </li>
+
+    </ol>
+
+</nav>
+
+</main>
+
+<footer>
+
+    <p>Tractatus de Electione Algorithmica</p>
+
+    <p>
+        Resolved Comparison and Demonstrated Preference
+    </p>
+
+    <p>© 2026 Nuño Valenzuela Alonso</p>
+
+    <p>
+        <a href="https://algorithmic-choice.github.io/">
+            Algorithmic Choice
+        </a>
+    </p>
+
+</footer>
+
+</body>
+</html>
