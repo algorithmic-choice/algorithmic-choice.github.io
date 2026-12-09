@@ -1,6 +1,425 @@
+
 <!DOCTYPE html>
 
-<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>首页 · RC–DP</title><style>body{font:17px/1.7 system-ui,sans-serif;max-width:1050px;margin:auto;padding:24px;background:#faf9fd;color:#302a40}nav{display:flex;flex-wrap:wrap;gap:12px 20px;border-bottom:1px solid #cfc5e1;padding:15px 0}a{color:#513581}a[aria-current]{font-weight:bold;text-decoration:underline}main{margin:42px auto;max-width:750px}.notice{border-left:4px solid #7456a2;padding:20px;background:#f0eafa}footer{margin-top:50px;border-top:1px solid #ddd;padding:20px 0}</style><style>.rcdp-zh-gigante{max-width:930px;margin:38px auto;padding:clamp(20px,4vw,38px);background:#f4effa;border:1px solid #c8b6dd;border-left:6px solid #7452a1;border-radius:12px;color:#302841}.rcdp-zh-gigante p{line-height:1.9}.rcdp-zh-gigante h3{margin:24px 0 10px}.rcdp-zh-gigante .note{border-top:1px solid #d7c8e6;padding-top:14px;font-size:.92rem}</style><style>.rcdp-paper-sources{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:35px 0 15px;padding:17px;background:#eee7f7;border-radius:8px}.rcdp-translation-scope{font-size:.93rem;color:#594e67;border-top:1px solid #d6c8e6;padding-top:16px}</style><meta content="noindex,follow" name="robots"/><link href="https://algorithmic-choice.github.io/zh/index.html" rel="canonical"/><link href="https://algorithmic-choice.github.io/index.html" hreflang="en" rel="alternate"/><link href="https://algorithmic-choice.github.io/es/index.html" hreflang="es" rel="alternate"/><link href="https://algorithmic-choice.github.io/ru/index.html" hreflang="ru" rel="alternate"/><link href="https://algorithmic-choice.github.io/zh/index.html" hreflang="zh-CN" rel="alternate"/><link href="https://algorithmic-choice.github.io/index.html" hreflang="x-default" rel="alternate"/><style>.language-selector{display:flex;flex-wrap:wrap;gap:8px 16px;padding:12px 0;border-bottom:1px solid #cfc5e1}.language-selector a{white-space:nowrap}.language-selector a[aria-current="page"]{font-weight:700;text-decoration:underline}</style><style>#rcdp-locale-switch{box-sizing:border-box;display:flex;align-items:center;gap:9px;width:max-content;max-width:calc(100% - 24px);margin:12px 12px 16px auto;padding:7px 10px;background:#faf7fd;border:1px solid #d7c7e7;border-radius:9px;color:#3c2758}#rcdp-locale-switch label{font:600 13px/1.4 system-ui,sans-serif;white-space:nowrap}#rcdp-locale-switch select{width:175px;max-width:175px;min-width:0;padding:7px;background:white;border:1px solid #bba6d1;border-radius:7px;color:#392354}#rcdp-localized-analysis{max-width:950px;margin:28px auto;padding:clamp(18px,3vw,32px);border:1px solid #d8c9e7;border-radius:13px;background:#faf7fd;color:#382650}#rcdp-localized-analysis h2{font:clamp(1.5rem,2.4vw,1.9rem)/1.25 Georgia,serif;color:#40265d}#rcdp-localized-analysis h3{margin-top:24px;color:#563779}#rcdp-localized-analysis p{line-height:1.8;max-width:84ch}</style><style>nav a.tractatus-nav-link,#rcdp-unified-navigation a.tractatus-nav-link{display:inline-flex!important;align-items:center!important;justify-content:center!important;padding:8px 13px!important;background:#5c387d!important;color:#fff!important;border:1px solid #4b2b6a!important;border-radius:9px!important;font-weight:700!important;text-decoration:none!important;box-shadow:0 2px 6px rgba(65,35,90,.14)!important}nav a.tractatus-nav-link:hover,nav a.tractatus-nav-link:focus-visible{background:#43265e!important;outline:2px solid #b69acf!important;outline-offset:2px!important}</style><style id="rcdp-global-navigation-style">
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>算法选择究竟能证明什么？ | Nuño Valenzuela Alonso</title>
+<meta content="What does an algorithmic choice actually demonstrate? Research by Nuno Valenzuela Alonso on algorithmic selection, demonstrated preference, computational evidence, verification and AI governance." name="description"/>
+<meta content="Nuño Valenzuela Alonso" name="author"/>
+<meta content="index, follow" name="robots"/>
+<meta content="index, follow" name="googlebot"/>
+<meta content="n55z71GH5WBuPa1FcowrtyjZCFF_s81OijHtBtKdHZs" name="google-site-verification"/>
+<link href="https://algorithmic-choice.github.io/" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="What Does an Algorithmic Choice Demonstrate?" property="og:title"/>
+<meta content="A philosophical-computational framework distinguishing observed algorithmic selection from demonstrated preference. Research by Nuno Valenzuela Alonso." property="og:description"/>
+<meta content="https://algorithmic-choice.github.io/" property="og:url"/>
+<meta content="Algorithmic Choice" property="og:site_name"/>
+<meta content="What Does an Algorithmic Choice Demonstrate?" name="citation_title"/>
+<meta content="Valenzuela Alonso, Nuño" name="citation_author"/>
+<meta content="10.5281/zenodo.23647211" name="citation_doi"/>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "What Does an Algorithmic Choice Demonstrate?",
+  "name": "What Does an Algorithmic Choice Demonstrate?",
+  "author": {
+    "@type": "Person",
+    "name": "Nuño Valenzuela Alonso",
+    "sameAs": "https://orcid.org/0009-0001-6897-3912"
+  },
+  "identifier": "https://doi.org/10.5281/zenodo.23647211",
+  "sameAs": "https://doi.org/10.5281/zenodo.23647211",
+  "url": "https://algorithmic-choice.github.io/",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "description": "A philosophical-computational framework distinguishing observed algorithmic selection from demonstrated preference, examining computational evidence, verification and the limits of algorithmic conclusions."
+}</script>
+<style>
+    :root {
+      --violet-dark: #39254F;
+      --violet: #72539C;
+      --violet-hover: #533578;
+      --violet-muted: #765C91;
+      --lavender: #F1EBF7;
+      --lavender-light: #F9F7FC;
+      --lavender-border: #DDD0EB;
+      --text: #33283D;
+      --muted: #655671;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--lavender-light);
+      color: var(--text);
+      font-family: "Times New Roman", Times, serif;
+      font-size: 19px;
+      line-height: 1.75;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: var(--lavender);
+      color: var(--violet-dark);
+      padding: 70px 7%;
+      border-bottom: 2px solid var(--lavender-border);
+    }
+
+    .eyebrow {
+      font-family: Georgia, serif;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--violet);
+    }
+
+    h1, h2, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--violet-dark);
+      font-weight: normal;
+    }
+
+    h1 {
+      font-size: clamp(32px, 5vw, 50px);
+      line-height: 1.2;
+      margin: 20px 0;
+      max-width: 950px;
+    }
+
+    h2 {
+      font-size: 29px;
+      line-height: 1.3;
+      margin-top: 0;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #E8DFF0;
+    }
+
+    h3 {
+      font-size: 23px;
+      line-height: 1.35;
+    }
+
+    .subtitle {
+      font-family: Georgia, serif;
+      font-size: 21px;
+      color: var(--violet-muted);
+      max-width: 850px;
+    }
+
+    .author {
+      margin-top: 30px;
+      color: #51405F;
+      font-family: Georgia, serif;
+      font-size: 17px;
+    }
+
+    nav {
+      background: var(--white);
+      border-bottom: 1px solid var(--lavender-border);
+      padding: 14px 7%;
+    }
+
+    nav .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 25px;
+    }
+
+    nav a {
+      font-family: Georgia, serif;
+      font-size: 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    main {
+      max-width: 1080px;
+      margin: 42px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background: var(--white);
+      padding: 38px;
+      border: 1px solid #E8DFF0;
+      border-radius: 12px;
+      margin-bottom: 28px;
+      box-shadow: 0 4px 18px rgba(72,44,96,0.04);
+    }
+
+    p {
+      margin: 0 0 20px;
+    }
+
+    a {
+      color: #684392;
+      text-decoration-color: #B9A3D3;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover {
+      color: var(--violet-hover);
+    }
+
+    a:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid var(--violet);
+      outline-offset: 4px;
+    }
+
+    .scientific-formula {
+      background: var(--lavender-light);
+      border: 1px solid var(--lavender-border);
+      border-radius: 9px;
+      padding: 26px 15px;
+      margin: 27px 0;
+      overflow-x: auto;
+      text-align: center;
+      color: var(--violet-dark);
+      font-size: 1.2em;
+    }
+
+    .scientific-formula math {
+      font-family: "Cambria Math", "STIX Two Math", serif;
+    }
+
+    .formula-caption {
+      font-family: Georgia, serif;
+      font-size: 14px;
+      color: var(--muted);
+      text-align: center;
+      margin-top: -12px;
+    }
+
+    .abstract-conclusion {
+      background: var(--lavender-light);
+      border-left: 4px solid var(--violet);
+      padding: 18px 22px;
+      color: var(--violet-dark);
+      margin-top: 28px;
+    }
+
+    .research-accordion {
+      background: var(--white);
+      border: 1px solid var(--lavender-border);
+      border-radius: 10px;
+      margin: 17px 0;
+      overflow: hidden;
+    }
+
+    .research-accordion summary {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 23px 24px;
+      cursor: pointer;
+      font-family: Georgia, serif;
+      font-size: 19px;
+      font-weight: 600;
+      line-height: 1.5;
+      color: var(--violet-dark);
+      list-style: none;
+    }
+
+    .research-accordion summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .research-accordion summary::after {
+      content: "+";
+      margin-left: auto;
+      flex-shrink: 0;
+      font-size: 27px;
+      color: var(--violet);
+    }
+
+    .research-accordion[open] summary::after {
+      content: "−";
+    }
+
+    .research-accordion summary:hover {
+      background: #F5F0FA;
+    }
+
+    .research-accordion[open] summary {
+      background: var(--lavender);
+      border-bottom: 1px solid var(--lavender-border);
+    }
+
+    .question-number {
+      flex-shrink: 0;
+      background: #EDE4F6;
+      color: var(--violet);
+      border-radius: 7px;
+      padding: 7px 11px;
+      font-size: 15px;
+    }
+
+    .accordion-content {
+      padding: 28px 30px;
+      line-height: 1.8;
+    }
+
+    .research-conclusion {
+      margin-top: 32px;
+      background: var(--lavender);
+      border-left: 4px solid var(--violet);
+      border-radius: 8px;
+      padding: 30px;
+    }
+
+    .research-conclusion h3 {
+      margin-top: 0;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--violet);
+      color: var(--white);
+      padding: 13px 24px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-family: Georgia, serif;
+      font-size: 16px;
+      font-weight: bold;
+      margin: 12px 10px 12px 0;
+    }
+
+    .button:hover {
+      background: var(--violet-hover);
+      color: var(--white);
+    }
+
+    .button.secondary {
+      background: var(--lavender);
+      color: var(--violet-dark);
+      border: 1px solid var(--lavender-border);
+    }
+
+    .button.secondary:hover {
+      background: #E8DDF3;
+    }
+
+    .metadata {
+      font-family: Georgia, serif;
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .viewer {
+      width: 100%;
+      height: 850px;
+      border: 1px solid var(--lavender-border);
+      border-radius: 8px;
+      margin-top: 20px;
+      background: white;
+    }
+
+    .keywords {
+      font-family: Georgia, serif;
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      padding: 38px 20px;
+      color: #756783;
+      font-family: Georgia, serif;
+      font-size: 14px;
+      border-top: 1px solid #E8DFF0;
+    }
+
+    @media (max-width: 650px) {
+      body {
+        font-size: 17px;
+      }
+
+      header {
+        padding: 45px 22px;
+      }
+
+      nav {
+        padding: 14px 22px;
+      }
+
+      section {
+        padding: 23px;
+      }
+
+      .research-accordion summary {
+        font-size: 17px;
+        padding: 17px;
+        gap: 12px;
+      }
+
+      .accordion-content {
+        padding: 20px;
+      }
+
+      .scientific-formula {
+        font-size: 0.95em;
+      }
+
+      .viewer {
+        height: 600px;
+      }
+    }
+    /* Matching the separate cross-paper link used on the Paper 2 page. */
+    .back-link { margin:22px 0 0; font:600 15px/1.5 Georgia,serif; }
+    .back-link a { color:var(--violet-dark); text-decoration:none; border-bottom:1px solid var(--violet-muted); }
+    .back-link a:hover { color:var(--violet-hover); }
+  </style>
+<style>.rcdp-global-nav{background:#f4effa;padding:12px max(16px,calc((100% - 1080px)/2));display:flex;flex-wrap:wrap;gap:8px 15px;font:600 14px/1.6 system-ui,sans-serif;border-bottom:1px solid #c8b6dd}.rcdp-global-nav a{color:#49326e;padding:5px}.rcdp-gigante{border-left:5px solid #72539c}.rcdp-gigante .notice{padding:14px;background:#f7f2fa}</style><style>
+.rcdp-sitebar{font:600 15px/1.55 system-ui,sans-serif;background:#f5f0fa;color:#302448;border-bottom:1px solid #c9b9db;padding:14px 22px}
+.rcdp-sitebar-inner{max-width:1120px;margin:auto}.rcdp-sitebar nav{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:8px 0}
+.rcdp-sitebar a,.rcdp-footer-links a{display:inline-block;padding:7px 11px;border:1px solid #c9b9db;border-radius:8px;color:#43296f;background:#fff;text-decoration:none}
+.rcdp-sitebar a:hover,.rcdp-footer-links a:hover{background:#e6d9f4;text-decoration:underline}
+.rcdp-sitebar a:focus-visible,.rcdp-footer-links a:focus-visible{outline:3px solid #a36212;outline-offset:3px}
+.rcdp-sitebar a[aria-current="page"]{background:#56358a;color:#fff;border-color:#56358a}
+.rcdp-sitebar .label{font-weight:700;margin-right:5px}.rcdp-sitebar .subnav{border-top:1px solid #d7cce5;margin-top:7px}
+.rcdp-footer-links{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0;font:600 14px/1.5 system-ui,sans-serif}
+@media(prefers-color-scheme:dark){.rcdp-sitebar{background:#2b2337;color:#f3ebfa;border-color:#625073}.rcdp-sitebar a,.rcdp-footer-links a{background:#382b49;color:#f6eaff;border-color:#76638b}.rcdp-sitebar a:hover,.rcdp-footer-links a:hover{background:#4e3b67}}
+</style><link href="https://algorithmic-choice.github.io/index.html" hreflang="en" rel="alternate"/><style>.rcdp-identity-footer{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 24px;margin:20px auto 0;padding:18px 10px;border-top:1px solid var(--lavender-border);font:15px/1.6 Georgia,serif}.rcdp-identity-footer a{overflow-wrap:anywhere}#rcdp-later-research-context{margin-top:28px}#rcdp-later-research-context p{max-width:80ch}</style><style>#rcdp-minmax-bridge{margin:30px 0;padding:22px;border-left:4px solid #7561a6;background:rgba(150,130,190,.07)}#rcdp-minmax-bridge math{max-width:100%;overflow-x:auto;margin:18px 0;font-size:1.25em}#rcdp-minmax-bridge p{max-width:80ch}</style><style>#rcdp-verified-lean{margin:2rem 0;padding:1.25rem;border:1px solid #b9add2;border-radius:12px}#rcdp-verified-lean details{margin:1rem 0;padding:1rem;border:1px solid #d7cde5;border-radius:8px}#rcdp-verified-lean summary{cursor:pointer;font-weight:700}#rcdp-verified-lean pre{max-height:440px;overflow:auto;white-space:pre;tab-size:2;background:#191b2a;color:#f3f2ff;padding:1rem;border-radius:8px;font-size:13px;line-height:1.5}#rcdp-verified-lean button{margin:12px;padding:8px 12px;cursor:pointer}#rcdp-verified-lean :focus-visible{outline:3px solid #6b4cac;outline-offset:3px}</style><style>#rcdp-reader-guide{padding:1.25rem 1.5rem;margin:1.5rem 0;border-left:4px solid #6b5798;background:rgba(136,110,185,.08);line-height:1.7}#rcdp-reader-guide p{max-width:78ch}#rcdp-reader-guide h2{margin-top:0}</style><style>figure.rcdp-historical-figure{box-sizing:border-box;display:block;width:min(100%,960px);max-width:960px;margin:28px auto 34px;padding:18px 20px 12px;background:#fff;border:1px solid var(--lavender-border,#ded4e8);border-radius:12px;box-shadow:0 3px 14px rgba(48,32,75,.055)}figure.rcdp-historical-figure img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain;object-position:center;background:#fff}figure.rcdp-historical-figure figcaption{font:italic 14px/1.55 Georgia,serif;color:var(--muted,#5d5666);text-align:center;margin:12px auto 0;max-width:78ch}@media(max-width:640px){figure.rcdp-historical-figure{padding:8px;margin:18px auto 24px}figure.rcdp-historical-figure figcaption{font-size:12px;padding:0 8px}}</style><style>#rcdp-unified-navigation{box-sizing:border-box;width:100%;padding:12px max(16px,calc((100% - 1120px)/2));background:var(--lavender,#f5eff9);border-bottom:1px solid var(--lavender-border,#d8c8e8);color:var(--violet-dark,#39254f)}#rcdp-unified-navigation nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0;padding:4px 0}#rcdp-unified-navigation .rcdp-section-links{margin-top:7px;padding-top:11px;border-top:1px solid var(--lavender-border,#d8c8e8)}#rcdp-unified-navigation a{display:inline-block;padding:8px 14px;background:#fff;color:var(--violet-dark,#39254f);border:1px solid var(--lavender-border,#cbb8dd);border-radius:10px;text-decoration:none;font:inherit;line-height:1.35}#rcdp-unified-navigation .rcdp-primary-links a{font-weight:600}#rcdp-unified-navigation .rcdp-section-links a{font-size:.9em;padding:6px 12px}#rcdp-unified-navigation a[aria-current="page"]{background:var(--violet,#55348b);color:#fff;border-color:var(--violet,#55348b)}#rcdp-unified-navigation a:hover:not([aria-current="page"]){background:var(--lavender-light,#faf7fd)}#rcdp-unified-navigation a:focus-visible{outline:3px solid var(--violet,#55348b);outline-offset:2px}@media(max-width:640px){#rcdp-unified-navigation{padding:10px 12px}#rcdp-unified-navigation nav{gap:6px}#rcdp-unified-navigation a{padding:7px 10px;font-size:.93em}}</style><style>#rcdp-unified-navigation{width:100%;max-width:none;box-sizing:border-box;margin:0 auto 24px;padding:16px max(20px,calc((100% - 1120px)/2));background:var(--lavender,#f5eff9);border-top:1px solid var(--lavender-border,#d8c8e8);border-bottom:1px solid var(--lavender-border,#d8c8e8)}#rcdp-unified-navigation nav{display:flex;flex-wrap:wrap;gap:9px 12px;align-items:center;width:100%;max-width:1120px;margin:0 auto;padding:0;background:transparent;border:0}#rcdp-unified-navigation nav.rcdp-section-links{margin-top:12px;padding-top:12px;border-top:1px solid var(--lavender-border,#d8c8e8)}#rcdp-unified-navigation a{box-sizing:border-box;display:inline-block;padding:9px 14px;background:#fff;border:1px solid var(--lavender-border,#d8c8e8);border-radius:10px;color:var(--violet-dark,#39254f);font:inherit;line-height:1.35;text-decoration:none}#rcdp-unified-navigation .rcdp-primary-links a{font-weight:600}#rcdp-unified-navigation .rcdp-section-links a{font-size:.9em;padding:7px 12px}#rcdp-unified-navigation a[aria-current="page"]{background:var(--violet,#55348b);border-color:var(--violet,#55348b);color:#fff}#rcdp-unified-navigation a:focus-visible{outline:3px solid #7452a4;outline-offset:2px}#rcdp-unified-navigation+main{margin-top:0}@media(max-width:640px){#rcdp-unified-navigation{padding:12px 16px;margin-bottom:16px}#rcdp-unified-navigation nav{gap:8px}#rcdp-unified-navigation a{padding:8px 11px;font-size:.92em}}</style><style>header{position:relative}#rcdp-language-right{display:flex;justify-content:flex-end;align-items:center;gap:10px;width:100%;max-width:1120px;box-sizing:border-box;margin:0 auto 18px;padding:0;background:transparent;color:var(--violet-dark,#39254f)}#rcdp-language-right label{font:600 14px/1.4 Georgia,serif;white-space:nowrap}#rcdp-language-choice{box-sizing:border-box;width:170px;min-width:170px;max-width:170px;padding:9px 12px;font:16px/1.35 Georgia,serif;color:var(--violet-dark,#39254f);background:#fff;border:1px solid var(--lavender-border,#d8c8e8);border-radius:9px}#rcdp-language-choice:focus-visible{outline:3px solid #7452a4;outline-offset:2px}@media(max-width:640px){#rcdp-language-right{justify-content:flex-start;flex-wrap:wrap;margin-bottom:16px}#rcdp-language-choice{width:160px;min-width:160px;max-width:160px}}</style><style>header:has(> #rcdp-language-right){padding-top:28px!important}header:has(> #rcdp-language-right) .container{padding-top:0!important}header:has(> #rcdp-language-right) h1{margin-top:12px!important}</style><style>#rcdp-advanced-results{max-width:1050px;margin:32px auto;padding:26px 28px;background:var(--lavender-light,#faf7fd);border:1px solid var(--lavender-border,#ded4e8);border-radius:14px;color:var(--violet-dark,#39254f)}#rcdp-advanced-results h2{margin:0 0 16px}#rcdp-advanced-results .rcdp-result-card{margin:24px 0 0;padding:18px 20px;background:#fff;border:1px solid var(--lavender-border,#ded4e8);border-radius:10px}#rcdp-advanced-results .rcdp-result-card h3{margin-top:0}#rcdp-advanced-results .rcdp-equation{padding:18px 12px;margin:15px 0;background:#f5f0fa;border-left:4px solid #6b4b98;border-radius:6px;font-family:Cambria,Georgia,serif;font-size:clamp(1rem,1.7vw,1.28rem);line-height:1.6;overflow-wrap:anywhere;word-break:normal;text-align:center}#rcdp-advanced-results .rcdp-evidence-status{font-size:.89em;line-height:1.5;color:#5b5264}@media(max-width:640px){#rcdp-advanced-results{padding:16px 12px}#rcdp-advanced-results .rcdp-result-card{padding:14px 12px}}</style><style id="rcdp-final-layout-rules">/* Layout correction only; original palette and typography are inherited. */
+header{position:relative!important;padding-top:24px!important;padding-bottom:32px!important;margin-top:0!important}
+header .container{padding-top:0!important;margin-top:0!important}
+#rcdp-language-right{display:flex!important;justify-content:flex-end!important;align-items:center!important;gap:12px!important;width:100%!important;max-width:1120px!important;box-sizing:border-box!important;margin:0 auto 18px!important;padding:0!important;background:transparent!important;border:0!important}
+#rcdp-language-right label{font:600 14px/1.4 Georgia,serif!important;white-space:nowrap!important}
+#rcdp-language-choice{box-sizing:border-box!important;width:174px!important;min-width:174px!important;max-width:174px!important;padding:9px 12px!important;font:16px/1.35 Georgia,serif!important;background:#fff!important;color:var(--violet-dark,#39254f)!important;border:1px solid var(--lavender-border,#d8c8e8)!important;border-radius:9px!important}
+#rcdp-unified-navigation{box-sizing:border-box!important;display:block!important;width:100%!important;max-width:none!important;margin:0 auto 24px!important;padding:16px max(20px,calc((100% - 1120px)/2))!important;background:var(--lavender,#f5eff9)!important;border-top:1px solid var(--lavender-border,#d8c8e8)!important;border-bottom:1px solid var(--lavender-border,#d8c8e8)!important}
+#rcdp-unified-navigation nav{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:8px 12px!important;max-width:1120px!important;width:100%!important;margin:0 auto!important;padding:0!important;background:transparent!important;border:0!important}
+#rcdp-unified-navigation nav.rcdp-section-links{margin-top:12px!important;padding-top:12px!important;border-top:1px solid var(--lavender-border,#d8c8e8)!important}
+#rcdp-unified-navigation a{display:inline-block!important;padding:8px 13px!important;line-height:1.35!important;background:#fff!important;color:var(--violet-dark,#39254f)!important;border:1px solid var(--lavender-border,#d8c8e8)!important;border-radius:9px!important;text-decoration:none!important}
+#rcdp-unified-navigation a[aria-current="page"]{background:var(--violet,#55348b)!important;color:#fff!important;border-color:var(--violet,#55348b)!important}
+#rcdp-unified-navigation .rcdp-section-links a{font-size:.9em!important;padding:7px 11px!important}
+#rcdp-unified-navigation+main{margin-top:0!important}
+figure.rcdp-historical-figure{box-sizing:border-box!important;width:min(100%,860px)!important;max-width:860px!important;margin:28px auto 34px!important;padding:14px 18px!important;background:#fff!important;border:1px solid var(--lavender-border,#ded4e8)!important;border-radius:12px!important}
+figure.rcdp-historical-figure img{display:block!important;width:100%!important;max-width:100%!important;height:auto!important;object-fit:contain!important}
+figure.rcdp-historical-figure figcaption{text-align:center!important;margin-top:12px!important;font-size:.88em!important;line-height:1.5!important}
+@media(max-width:640px){#rcdp-language-right{justify-content:flex-end!important;flex-wrap:wrap!important}#rcdp-unified-navigation{padding:12px 14px!important}#rcdp-unified-navigation nav{gap:7px!important}figure.rcdp-historical-figure{padding:8px!important;margin:20px auto!important}}
+</style><style>#philosophy{max-width:1000px;margin:32px auto;padding:26px 30px;border:1px solid var(--lavender-border,#ded4e8);border-radius:12px;background:var(--lavender-light,#faf7fd);color:var(--violet-dark,#39254f)}#philosophy h2{margin-top:0}#philosophy h3{margin:24px 0 8px}#philosophy p{max-width:78ch;line-height:1.75}@media(max-width:640px){#philosophy{padding:18px 16px;margin:22px auto}}</style><style>#rcdp-pub-records{margin:24px 0;padding:22px;background:#f8f3fc;border:1px solid #d6c7e6;border-radius:12px}#rcdp-pub-records h3{margin:0 0 12px}#rcdp-pub-records a,.rcdp-access a{display:inline-block;padding:10px 14px;margin:5px;background:#fff;border:1px solid #ae93c9;border-radius:8px;color:#40265d;text-decoration:none;font-weight:600}.rcdp-access{display:flex;flex-wrap:wrap;gap:6px}main .scholarly-chapter{max-width:1000px;margin:26px auto;padding:clamp(20px,3vw,38px);background:#faf7fd;border:1px solid #ddd0e8;border-radius:13px}main .scholarly-chapter h2{font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.25;color:#392354}main .scholarly-chapter h3{color:#56377a;margin-top:26px}main .scholarly-chapter p,main .scholarly-chapter li{max-width:85ch;line-height:1.82}main .scholarly-chapter .lead{font-size:1.13rem;color:#4f3a65}main .scholarly-chapter .formula-box{padding:20px 16px;background:white;border:2px solid #a084bd;border-left:6px solid #70509a;border-radius:9px;text-align:center;font:clamp(1.02rem,1.7vw,1.27rem)/1.7 Cambria,Georgia,serif;overflow-wrap:anywhere;margin:18px 0}main .scholarly-chapter .scope{padding:14px 18px;background:#eee6f7;border-left:4px solid #725199}main .scholarly-chapter figure{max-width:820px;margin:30px auto;padding:12px;background:#fff;border:1px solid #d8c9e7;border-radius:10px}main .scholarly-chapter figure img{display:block;width:100%;height:auto}main .scholarly-chapter figcaption{font-size:.9rem;text-align:center;margin-top:10px}main .scholarly-chapter ul{padding-left:27px;list-style:disc outside}main .scholarly-chapter li{display:list-item;margin:7px 0}@media(max-width:640px){main .scholarly-chapter{padding:18px 14px;margin:18px 8px}}</style><style>header{position:relative!important}#rcdp-language-right{position:absolute!important;top:16px!important;right:20px!important;left:auto!important;z-index:30!important;display:flex!important;flex-direction:row!important;align-items:center!important;gap:9px!important;max-width:calc(100% - 40px)!important;padding:7px 10px!important;border:1px solid rgba(95,61,125,.22)!important;border-radius:10px!important;background:#faf7ff!important;box-shadow:0 3px 10px rgba(48,25,73,.09)!important}#rcdp-language-right label{font-size:.82rem!important;white-space:nowrap!important;color:#40265d!important}#rcdp-language-choice{width:auto!important;min-width:150px!important;max-width:190px!important;min-height:38px!important;padding:6px 8px!important;border-radius:7px!important;background:#fff!important;color:#342044!important;font-size:.91rem!important}header>.container{padding-top:80px!important}@media(max-width:640px){#rcdp-language-right{position:relative!important;top:auto!important;right:auto!important;margin:10px 12px 0 auto!important;width:max-content!important;max-width:calc(100% - 24px)!important}header>.container{padding-top:18px!important}#rcdp-language-choice{min-width:125px!important;max-width:155px!important}}.rcdp-research-expansion{margin:30px auto;padding:clamp(20px,3vw,34px);max-width:1020px;background:#faf7fd;border:1px solid #dacbe9;border-radius:14px;color:#392650}.rcdp-research-expansion h2{font:clamp(1.55rem,2.5vw,2rem)/1.25 Georgia,serif;color:#3e255d}.rcdp-research-expansion h3{margin-top:28px;color:#4a2e6e}.rcdp-research-expansion p,.rcdp-research-expansion li{line-height:1.8;max-width:85ch}.rcdp-research-expansion ul{list-style:disc outside;padding-left:30px}.rcdp-research-expansion li{display:list-item;margin:8px 0}.rcdp-research-expansion .math-note{margin:20px 0;padding:18px;background:#fff;border:2px solid #a88bc5;border-left:6px solid #70509b;border-radius:9px;text-align:center;font:1.13rem/1.7 Cambria,Georgia,serif;overflow-wrap:anywhere}.rcdp-research-expansion .qualification{padding:14px 18px;background:#f0e8f7;border-left:4px solid #725398}</style><style>#publication .rcdp-publication-access{display:block!important;visibility:visible!important;margin:22px 0!important;padding:20px 22px!important;background:#f8f4fb!important;border:1px solid #d6c5e7!important;border-radius:12px!important}#publication .rcdp-publication-access h3{margin:0 0 8px!important;font-size:1.18rem!important;color:#40265d!important}#publication .rcdp-publication-access p{line-height:1.55!important;margin:0 0 14px!important}#publication .rcdp-publication-buttons{display:flex!important;flex-wrap:wrap!important;gap:10px!important}#publication .rcdp-publication-buttons a{display:inline-block!important;padding:10px 14px!important;background:#fff!important;border:1px solid #ad92c7!important;border-radius:9px!important;color:#392354!important;text-decoration:none!important;font-weight:600!important}#publication .rcdp-publication-buttons a:focus-visible{outline:3px solid #7553a3;outline-offset:2px}</style><style>#rcdp-scientific-expansion h4{font-size:1.04rem;color:#594078;margin:20px 0 9px}#rcdp-scientific-expansion ul{list-style:disc outside;padding-left:28px;margin:14px 0 22px}#rcdp-scientific-expansion li{display:list-item;line-height:1.7;margin:7px 0}#rcdp-scientific-expansion .math-note{font-size:clamp(1rem,1.6vw,1.2rem);overflow-wrap:anywhere}</style><style id="rcdp-language-final-override">/* Last stylesheet wins: compact, aligned, never a full-width bar. */
+#rcdp-language-right{position:relative!important;inset:auto!important;top:auto!important;left:auto!important;right:auto!important;bottom:auto!important;display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-end!important;gap:8px!important;float:none!important;width:max-content!important;min-width:0!important;max-width:calc(100% - 24px)!important;height:auto!important;min-height:0!important;margin:10px 12px 12px auto!important;padding:7px 9px!important;background:#faf7fd!important;border:1px solid #d7c7e7!important;border-radius:9px!important;box-shadow:none!important;z-index:5!important}
+#rcdp-language-right label{display:inline-block!important;width:auto!important;white-space:nowrap!important;font:600 13px/1.4 system-ui,sans-serif!important;color:#41275e!important;margin:0!important}
+#rcdp-language-choice{box-sizing:border-box!important;display:inline-block!important;flex:0 0 165px!important;width:165px!important;min-width:0!important;max-width:165px!important;height:36px!important;min-height:36px!important;margin:0!important;padding:5px 8px!important;border:1px solid #bba6d1!important;border-radius:7px!important;background:white!important;color:#392354!important;font:14px/1.35 system-ui,sans-serif!important}
+header{position:relative!important}header>.container{padding-top:8px!important}header h1{margin-top:12px!important}
+@media(max-width:480px){#rcdp-language-right{margin-right:10px!important;max-width:calc(100% - 20px)!important}#rcdp-language-choice{flex-basis:145px!important;width:145px!important;max-width:145px!important}}
+</style><style>nav a.tractatus-nav-link,#rcdp-unified-navigation a.tractatus-nav-link{display:inline-flex!important;align-items:center!important;justify-content:center!important;padding:8px 13px!important;background:#5c387d!important;color:#fff!important;border:1px solid #4b2b6a!important;border-radius:9px!important;font-weight:700!important;text-decoration:none!important;box-shadow:0 2px 6px rgba(65,35,90,.14)!important}nav a.tractatus-nav-link:hover,nav a.tractatus-nav-link:focus-visible{background:#43265e!important;outline:2px solid #b69acf!important;outline-offset:2px!important}</style><style id="rcdp-global-navigation-style">
 /* Unified global navigation and integrated language selector */
 #rcdp-global-bar{box-sizing:border-box!important;width:100%!important;max-width:none!important;position:relative!important;display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:12px!important;padding:12px clamp(14px,3vw,38px)!important;margin:0!important;background:#f1eaf7!important;border-top:1px solid #dacbe8!important;border-bottom:1px solid #dacbe8!important;box-shadow:none!important;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif!important;z-index:20!important}
 #rcdp-global-bar .rcdp-global-links{display:flex!important;flex:1 1 540px!important;flex-wrap:wrap!important;align-items:center!important;gap:9px!important;min-width:0!important}
@@ -15,4 +434,614 @@
 header #rcdp-language-right,header #rcdp-es-language,header #rcdp-locale-switch,header #language-box{display:none!important}
 header>.container{padding-top:12px!important}
 @media(max-width:720px){#rcdp-global-bar{gap:10px!important;padding:10px 12px!important}#rcdp-global-bar .rcdp-global-links{flex-basis:100%!important;gap:6px!important}#rcdp-global-bar .rcdp-global-links a{padding:8px 10px!important;min-height:38px!important}#rcdp-global-bar .rcdp-global-locale{margin-left:auto!important}}
-</style><style>#rcdp-zh-scientific{max-width:1000px;margin:28px auto;padding:clamp(20px,3vw,36px);background:#faf7fd;border:1px solid #ddcfea;border-radius:14px;color:#352344}#rcdp-zh-scientific h2{font-size:clamp(1.55rem,2.5vw,2rem);line-height:1.4;color:#3e255d}#rcdp-zh-scientific h3{margin:28px 0 12px;font-size:1.22rem;color:#503274}#rcdp-zh-scientific p{line-height:1.95;max-width:86ch}#rcdp-zh-scientific .formula{padding:16px;margin:18px 0;background:white;border:2px solid #aa90c3;border-left:6px solid #76539b;border-radius:9px;text-align:center;overflow-wrap:anywhere;font:1.1rem/1.7 Cambria,Georgia,serif}#rcdp-zh-scientific .proof{padding:14px 18px;background:#eee7f7;border-left:4px solid #76539b}</style></head><body><nav aria-label="主导航" id="rcdp-global-bar"><div class="rcdp-global-links"><a aria-current="page" href="index.html">首页</a><a href="shuxue-lilun.html">数学理论</a><a href="yanjiu-wenku.html">证据与研究文献</a><a href="zhexue.html">哲学</a><a class="tractatus-nav-link" href="tractatus.html">Tractatus</a></div><div class="rcdp-global-locale"><label for="rcdp-global-language">语言</label><select aria-label="语言" id="rcdp-global-language"><option disabled="disabled" selected="selected" value="">选择语言…</option><option value="../index.html">🇬🇧 English</option><option value="../es/index.html">🇪🇸 Español</option><option value="../ru/index.html">🇷🇺 Русский</option></select></div></nav><header><nav aria-label="语言版本" class="language-selector"></nav></header><main><h1>算法作出的选择究竟能证明什么？</h1><h2>研究问题</h2><p>人工智能系统能够选择行动、排列备选方案并给出答案。然而，仅仅观察到某个输出，并不能证明被选方案优于其他方案，也不能证明系统已完成相关比较，更不能证明该决定具有全局最优性。</p><h2>RC–DP 的研究目标</h2><p>“已判定的比较与已证实的偏好”（Resolved Comparison – Demonstrated Preference，RC–DP）研究：在什么证据、比较规则和数学假设下，我们才能合理地从算法的选择推断出更强的结论？本研究区分四个层次：系统选择了什么、证据支持什么、形式化证明在其假设范围内确立了什么，以及是否获得人的授权执行相应行动。</p><h2>如何阅读</h2><p>建议先理解研究问题，再阅读数学陈述及其假设，最后查看证明和对应的 Lean 源文件。已报告的验证结果不等于独立复现；尚未解决的问题也不能当作已证明的结论。</p><p class="notice">中文学术导读（修订版）。完整的数学公式、原始证明、参考文献及 Lean 源代码请参阅英文原版；本页不声称已经翻译整部 Atlas。</p><section class="rcdp-zh-gigante" id="rcdp-zh-gigante-implications"><h2>论文 1 · 从算法选择到证据责任</h2><h3>原始研究确立了什么</h3><p>算法选择是可以观察到的计算结果，但它本身并不构成关于偏好的充分论证。根据已声明的判定框架，已判定的比较是严格偏好判定的必要条件；要得出特定方向的严格偏好结论，还需要能够支持该方向与强度的比较证据。缺乏此类证据，并不意味着相反偏好已经得到证明。</p><h3>后续 RC–DP 研究增加了什么</h3><p>GIGANTE 的后续研究进一步区分了可观察的输出与验证相关命题所需的信息。某种表示可能保留被选行动，却丢失影响命题真值的语义差异。在明确的观察条件和语义假设下，这种信息损失可能阻碍精确验证；但这并不意味着所有表示都不充分。</p><h3>哲学结论</h3><p>能够作出选择，并不等于能够证明该选择具有充分依据。对计算结果所作断言的强度，不应超过现有证据所能支持的范围。即使比较已经得到数学论证，也不能据此自动推断人类已授权执行相应行动。</p><h3>科学边界</h3><p>这些联系来自 RC–DP 的后续研究，是对 Paper 1 的哲学解释与研究延伸，并非 Paper 1 新增的数学定理。</p><p class="note">本节依据 RC–DP GIGANTE 后续研究增补，不改变历史论文的定理、实验、DOI 或 Lean 验证状态。</p></section><nav aria-label="英文原版" class="rcdp-paper-sources"><strong>英文原版： </strong></nav><p class="rcdp-translation-scope">本页为中文科学导读，保留 RC–DP 的关键概念区分，并非历史论文及 Lean 证明的完整翻译。</p><section id="rcdp-localized-analysis"><h2>关于证据与论证的四个问题</h2><h3>真值与论证充分性有何区别？</h3><p>一个命题可能为真，但现有观察并不足以证明它。真值关乎命题是否成立；论证充分性关乎证据和有效推理是否足以支持该断言。算法选择某个选项，并不自动证明该选项优于其他选项。</p><h3>为什么必须区分证据缺失与证据冲突？</h3><p>证据缺失意味着没有足够的正面或反面支持；证据冲突意味着两种支持同时存在。四值逻辑用相互独立的正面支持和反面支持来保留这种区别。冲突本身并不构成采取行动的授权。</p><h3>表示能够保留哪些信息？</h3><p>如果两个底层状态产生相同的观察结果，却在目标属性上存在差异，那么仅依赖该观察结果的程序不可能同时准确重建两个状态的属性。这是特定表示的信息限制，而不是所有人工智能系统都无法进行重建的普遍结论。</p><h3>为什么有充分依据的结论仍不等于行动授权？</h3><p>数学证书可以在明确的假设下证明某项比较成立，但判断标准是否合法正当、机构由谁负责以及是否允许执行行动，都需要额外的证据与决定。形式正确性本身不构成伦理或法律授权。</p></section><section id="rcdp-zh-scientific"><h2>研究结果：问题、数学表达与论证</h2><h3>为什么算法选择不能证明某个选项更优？</h3><p>人工智能系统输出一个选项，只能直接证明该程序在给定输入和执行条件下选择了它。程序可能使用启发式规则、预设优先级或未完成的搜索。要证明选项 b 严格优于选项 a，还必须指定比较标准 c，并提供能够解决该比较的可采纳证据。</p><div aria-label="Selected(h,b) ⇏ DemonstratedPreference(h,c,b,a)" class="formula" role="math">Selected(h,b) ⇏ DemonstratedPreference(h,c,b,a)</div><p class="proof">这里 h 表示决策时可用的信息，b 为被选选项，a 为比较对象，c 为比较标准。构造一个已经选择 b、但不存在可采纳的严格优越性证据的模型，就能否定“选择必然蕴含已证明偏好”这一普遍推论。这个反例不意味着 b 一定较差，只说明选择与比较论证是不同的性质。</p><h3>什么时候不完整的证据仍足以证明严格比较？</h3><p>不知道全部数值，并不意味着无法得出严格结论。例如，若有充分依据证明 a 的所有可能取值不超过 4，而 b 的所有可能取值不低于 7，那么无论尚未观察的数值如何变化，都有 a&lt;b。关键在于上下界对全部相容补全均有效，而不是仅在样本中成立。</p><div aria-label="U_E(a)&lt;L_E(b) ⇒ ∀g∈D(E), V_g(a)&lt;V_g(b)" class="formula" role="math">U_E(a)&lt;L_E(b) ⇒ ∀g∈D(E), V_g(a)&lt;V_g(b)</div><p class="proof">E 是已有证据，D(E) 是与证据相容的非空补全集合，g 是其中一个补全，V_g 是在该补全下的取值，U_E 和 L_E 分别是有效上界和下界。对任意 g，有 V_g(a)≤U_E(a)&lt;L_E(b)≤V_g(b)，故严格比较成立。反向等价仅在特定有限 MIN/MAX 表达式语言及其结构假设下得到证明。</p><h3>为什么必须区分证据缺失与证据冲突？</h3><p>如果没有来源支持一个命题，也没有来源支持其否定，这是证据缺失。如果两个方向都有支持，则是证据冲突。把两者都压缩成“未知”会丢失重要信息。Belnap–Dunn 四值逻辑用两个独立的支持位记录这一区别。</p><div aria-label="T=(1,0), F=(0,1), B=(1,1), N=(0,0)" class="formula" role="math">T=(1,0), F=(0,1), B=(1,1), N=(0,0)</div><p class="proof">T 表示仅有正面支持，F 表示仅有反面支持，B 表示正反支持并存，N 表示两者均无。信息序比较支持信息的积累，真值序则以不同方式比较正反支持。四值不是四个概率，也不会自动决定哪份报告可信或是否可以采取行动。</p><h3>观察结果无法恢复哪些信息？</h3><p>设两个底层状态 w₁ 和 w₂ 产生相同的观察 O，却在目标性质 P 上不同。任何只接收 O 的确定性重建程序，面对这两个状态都会得到相同输入，因此不可能对两者同时给出正确且不同的答案。</p><div aria-label="O(w₁)=O(w₂) ∧ P(w₁)≠P(w₂) ⇒ 不存在精确的 h 使 h∘O=P" class="formula" role="math">O(w₁)=O(w₂) ∧ P(w₁)≠P(w₂) ⇒ 不存在精确的 h 使 h∘O=P</div><p class="proof">反证：假设 h 能精确重建 P，则 h(O(w₁))=P(w₁)，且 h(O(w₂))=P(w₂)。因为两次观察相同，h 的输出必相同，于是 P(w₁)=P(w₂)，与前提矛盾。这个结论限制的是指定观察表示所保留的信息，并非断言所有人工智能系统都无法重建该性质。</p><h3>数学证明何时能够用于真实的人工智能系统？</h3><p>数学证明可以说明：在所有与证据模型相容的状态中，某个性质都成立。但要把结论用于真实系统，还需要独立证明真实状态属于这个相容集合。形式证明本身不能自动提供这项外部事实。</p><div aria-label="[∀w∈Γ(E),P(w)] ∧ w_actual∈Γ(E) ⇒ P(w_actual)" class="formula" role="math">[∀w∈Γ(E),P(w)] ∧ w_actual∈Γ(E) ⇒ P(w_actual)</div><p class="proof">Γ(E) 表示与证据相容的外部状态集合，P 是目标性质，w_actual 是真实状态。第二个前提必须由数据来源、记录准确性、系统身份和模型适用性的证据支持。来源记录失真与证书所证明的性质不等于外部主张，是两类不同的缺陷。</p><h3>什么时候可以对神经网络的两个输出作全域比较？</h3><p>如果两个连续输出函数 f_a 和 f_b 定义在非空紧致输入域 D 上，我们可以考察同一输入 x 上的联合差值 m(x)=f_b(x)−f_a(x)。要证明第二个输出在所有输入上严格更大，不能只检查若干样本，也不能将不同输入上的边际极值随意组合。</p><div aria-label="∀x∈D, f_a(x)&lt;f_b(x) ⇔ minₓ∈D[f_b(x)−f_a(x)]&gt;0" class="formula" role="math">∀x∈D, f_a(x)&lt;f_b(x) ⇔ minₓ∈D[f_b(x)−f_a(x)]&gt;0</div><p class="proof">连续性与紧致性保证联合差值取得最小值。若最小值为正，所有输入上的差值都为正；反过来，如果差值处处为正，则在取得最小值的点上仍为正。这是一个有明确假设的数学定理，并不意味着任意已部署神经网络都具备完整的自动验证器。</p></section></main><footer>Nuño Valenzuela Alonso · RC–DP</footer><script>document.getElementById('rcdp-global-language').addEventListener('change',function(){if(this.value)window.location.assign(this.value);});</script></body></html>
+</style></head>
+<body>
+<nav aria-label="Main navigation" id="rcdp-global-bar"><div class="rcdp-global-links"><a aria-current="page" href="index.html">算法选择</a><a href="shuxue-lilun.html">数学证明</a><a href="yanjiu-wenku.html">实证证据</a><a href="zhexue.html">逻辑与哲学</a><a class="tractatus-nav-link" href="tractatus.html">Tractatus</a></div><div class="rcdp-global-locale"><label for="rcdp-global-language">语言</label><select aria-label="Language" id="rcdp-global-language"><option disabled="disabled" selected="selected" value="">选择语言…</option><option value="../index.html">🇬🇧 English</option><option value="../es/index.html">🇪🇸 Español</option><option value="../ru/index.html">🇷🇺 Русский</option></select></div></nav><header>
+<div class="container">
+<div class="eyebrow">
+        Algorithmic Choice · Scientific Research
+      </div>
+<h1>算法选择究竟能证明什么？</h1>
+<p class="subtitle">
+        Computational Evidence, Verification and
+        the Limits of Algorithmic Decisions
+      </p>
+<div class="author">
+<strong>Nuño Valenzuela Alonso</strong><br/>
+        Philosopher
+      </div>
+<p class="back-link"><a href="../What_does_a_computation_actually_prove.html">Read Paper 2: What does a computation actually prove?</a></p><p class="back-link"><a href="../An_Empirical_Demonstration_of_the_Limits_of_Algorithmic_Selection.html">Read Paper 3: What does empirical evidence demonstrate about algorithmic choice?</a></p>
+</div>
+</header><div aria-label="Scientific papers and page sections" id="rcdp-unified-navigation" role="navigation"><nav aria-label="Sections of this paper" class="rcdp-section-links"><a href="#abstract">Key Finding</a><a href="#research-questions">Research Questions</a><a href="#scientific-conclusion">Conclusions</a><a href="#publication">Publication &amp; PDF</a><a href="#philosophy">Philosophy</a><a href="#rcdp-scientific-expansion">Research Findings</a></nav></div>
+<main>
+<!-- ABSTRACT -->
+<aside id="rcdp-reader-guide"><h2>From Algorithmic Selection to Demonstrated Preference</h2><p>算法决策能够确立系统选择了某个备选方案，但不能仅凭这一事实证明该方案优于其他方案，或证明系统已经完成相关比较。</p><p>这种区分是“已解决比较与已证明偏好”（Resolved Comparison – Demonstrated Preference，RC–DP）的核心。研究考察在何种证据与数学假设下，算法输出能够支持更强的比较结论。</p><p>下文通过概念分析、数学推理和形式化验证展开这一问题。每项结果都应连同其假设、证明范围与限制一起理解。</p></aside><section id="abstract">
+<h2>为什么算法选择本身不能证明偏好？</h2><p>算法能够选择一个备选方案，却未必已经证明该方案优于其他方案。选择记录程序返回了什么；<strong>已证明的偏好</strong>则需要可采纳的比较、明确的判断标准，以及足以确定比较结果的证据。二者的区别是逻辑上的，并不意味着算法决策通常都是错误的。</p>
+<div class="scientific-formula">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<menclose notation="box">
+<mrow>
+<msub>
+<mi mathvariant="normal">Selected</mi>
+<mi>h</mi>
+</msub>
+<mo>(</mo><mi>b</mi><mo>)</mo>
+<mo>⊭</mo>
+<msubsup>
+<mi>DP</mi><mi>h</mi><mi>C</mi>
+</msubsup>
+<mo>(</mo><mi>b</mi><mo>,</mo>
+<mi>a</mi><mo>)</mo>
+</mrow>
+</menclose>
+</math>
+</div>
+<p class="abstract-conclusion">可以构造一个反例模型：某个备选方案确实被选中，但没有证据证明它严格优于另一方案。因此，从观察到选择这一事实，不能直接推导出已证明的严格偏好。本文研究选择何时能够支持偏好归属，以及仅凭计算历史所能得出的结论有何边界。</p>
+</section><figure class="rcdp-historical-figure" id="rcdp-original-figure-1"><img alt="图 1：算法选择不等于已证明偏好。" decoding="async" loading="eager" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5MDAiIGhlaWdodD0iMTA1MCIgdmlld0JveD0iMCAwIDkwMCAxMDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+PHRpdGxlIGlkPSJ0aXRsZSI+5Zu+IDE8L3RpdGxlPjxkZXNjIGlkPSJkZXNjIj7nrpfms5XpgInmi6nmlrnmoYggYu+8jOS9huayoeacieivgeaYjuWFtuS8mOS6juaWueahiCBhIOeahOWPr+mHh+e6s+avlOi+g+ivgeaNruOAgjwvZGVzYz48ZGVmcz48bWFya2VyIGlkPSJhcnJvdyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI5IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI3IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMEwxMCA1TDAgMTBaIiBmaWxsPSIjNTYyYzgyIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSI5MDAiIGhlaWdodD0iMTA1MCIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iRGVqYVZ1IFNhbnMsIEFyaWFsLCBzYW5zLXNlcmlmIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLC0yNSkiPjxyZWN0IHg9IjI4NSIgeT0iNzAiIHdpZHRoPSIzMzAiIGhlaWdodD0iNjYiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNTYyYzgyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI0NTAuMCIgeT0iMTEyLjAiIGZvbnQtc2l6ZT0iMjUiIGZpbGw9IiM1NjJjODIiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBTYW5zIENKSyBTQywgTWljcm9zb2Z0IFlhSGVpLCBXZW5RdWFuWWkgTWljcm8gSGVpLCBzYW5zLXNlcmlmIj7lj6/pgInmlrnmoYg8L3RleHQ+PHBhdGggZD0iTTQ1MCAxMzYgTDI1MCAxNzYiIHN0cm9rZT0iIzU2MmM4MiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTQ1MCAxMzYgTDY1MCAxNzYiIHN0cm9rZT0iIzU2MmM4MiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIi8+PHJlY3QgeD0iOTAiIHk9IjE4MCIgd2lkdGg9IjMyMCIgaGVpZ2h0PSI4NSIgcng9IjEyIiBmaWxsPSIjZWFlM2YyIiBzdHJva2U9IiM1NjJjODIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjI1MC4wIiB5PSIyMTcuNSIgZm9udC1zaXplPSIyNSIgZmlsbD0iIzU2MmM4MiIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIFNhbnMgQ0pLIFNDLCBNaWNyb3NvZnQgWWFIZWksIFdlblF1YW5ZaSBNaWNybyBIZWksIHNhbnMtc2VyaWYiPuaWueahiCBiPC90ZXh0Pjx0ZXh0IHg9IjI1MC4wIiB5PSIyNDkuNSIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzI1MjMzMiIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gU2FucyBDSksgU0MsIE1pY3Jvc29mdCBZYUhlaSwgV2VuUXVhbllpIE1pY3JvIEhlaSwgc2Fucy1zZXJpZiI+5bey6YCJ5oupPC90ZXh0PjxyZWN0IHg9IjQ5MCIgeT0iMTgwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9Ijg1IiByeD0iMTIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzY4NjQ3NCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNjUwLjAiIHk9IjIxNy41IiBmb250LXNpemU9IjI1IiBmaWxsPSIjNjg2NDc0IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gU2FucyBDSksgU0MsIE1pY3Jvc29mdCBZYUhlaSwgV2VuUXVhbllpIE1pY3JvIEhlaSwgc2Fucy1zZXJpZiI+5pa55qGIIGE8L3RleHQ+PHRleHQgeD0iNjUwLjAiIHk9IjI0OS41IiBmb250LXNpemU9IjIwIiBmaWxsPSIjMjUyMzMyIiBmb250LXdlaWdodD0ibm9ybWFsIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBTYW5zIENKSyBTQywgTWljcm9zb2Z0IFlhSGVpLCBXZW5RdWFuWWkgTWljcm8gSGVpLCBzYW5zLXNlcmlmIj7mnKrpgInmi6k8L3RleHQ+PHBhdGggZD0iTTI1MCAyNjUgTDQ1MCAzMDciIHN0cm9rZT0iIzU2MmM4MiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIiBzdHJva2UtZGFzaGFycmF5PSI4IDYiLz48cGF0aCBkPSJNNjUwIDI2NSBMNDUwIDMwNyIgc3Ryb2tlPSIjNTYyYzgyIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1kYXNoYXJyYXk9IjggNiIvPjxyZWN0IHg9IjE4MCIgeT0iMzEwIiB3aWR0aD0iNTQwIiBoZWlnaHQ9Ijk1IiByeD0iMTIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzljNGEyNCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNDUwLjAiIHk9IjM1Mi41IiBmb250LXNpemU9IjE5IiBmaWxsPSIjOWM0YTI0IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gU2FucyBDSksgU0MsIE1pY3Jvc29mdCBZYUhlaSwgV2VuUXVhbllpIE1pY3JvIEhlaSwgc2Fucy1zZXJpZiI+5rKh5pyJ6K+B5piOIGIg5pu05LyY55qE6K+B5o2uPC90ZXh0Pjx0ZXh0IHg9IjQ1MC4wIiB5PSIzODQuNSIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzI1MjMzMiIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gU2FucyBDSksgU0MsIE1pY3Jvc29mdCBZYUhlaSwgV2VuUXVhbllpIE1pY3JvIEhlaSwgc2Fucy1zZXJpZiI+5bCa5pyq6K+B5piO5YGP5aW9PC90ZXh0PjwvZz48ZyBmb250LWZhbWlseT0iRGVqYVZ1IFNhbnMsIEFyaWFsLCBzYW5zLXNlcmlmIj48cGF0aCBkPSJNMzIgNDM1SDg2OCIgc3Ryb2tlPSIjZDVjOWUyIi8+PHRleHQgeD0iNDUwIiB5PSI0NzAiIGZvbnQtc2l6ZT0iMjUiIGZpbGw9IiM1NjJjODIiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBTYW5zIENKSyBTQywgTWljcm9zb2Z0IFlhSGVpLCBXZW5RdWFuWWkgTWljcm8gSGVpLCBzYW5zLXNlcmlmIj7lm74gMTwvdGV4dD48dGV4dCB4PSI0NTAiIHk9IjUxMCIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzI1MjMzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gU2FucyBDSksgU0MsIE1pY3Jvc29mdCBZYUhlaSwgV2VuUXVhbllpIE1pY3JvIEhlaSwgc2Fucy1zZXJpZiI+5Zu+56S6566X5rOV5LuO5Lik5Liq5Y+v6YCJ5pa55qGI5Lit6YCJ5oup5pa55qGIIGLjgII8L3RleHQ+PHRleHQgeD0iNDUwIiB5PSI1MzkiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiMyNTIzMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIFNhbnMgQ0pLIFNDLCBNaWNyb3NvZnQgWWFIZWksIFdlblF1YW5ZaSBNaWNybyBIZWksIHNhbnMtc2VyaWYiPumAieaLqeihqOaYjueoi+W6j+i/lOWbnueahOWKqOS9nO+8jOS9hjwvdGV4dD48dGV4dCB4PSI0NTAiIHk9IjU2OCIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzI1MjMzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gU2FucyBDSksgU0MsIE1pY3Jvc29mdCBZYUhlaSwgV2VuUXVhbllpIE1pY3JvIEhlaSwgc2Fucy1zZXJpZiI+5pys5L6L6K6w5b2V5rKh5pyJ5Y+v6YeH57qz55qE5q+U6L6D6K+B5o2uPC90ZXh0Pjx0ZXh0IHg9IjQ1MCIgeT0iNTk3IiBmb250LXNpemU9IjIwIiBmaWxsPSIjMjUyMzMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBTYW5zIENKSyBTQywgTWljcm9zb2Z0IFlhSGVpLCBXZW5RdWFuWWkgTWljcm8gSGVpLCBzYW5zLXNlcmlmIj7or4HmmI4gYiDkvJjkuo4gYeOAgjwvdGV4dD48dGV4dCB4PSI0NTAiIHk9IjYzOCIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzU2MmM4MiIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIFNhbnMgQ0pLIFNDLCBNaWNyb3NvZnQgWWFIZWksIFdlblF1YW5ZaSBNaWNybyBIZWksIHNhbnMtc2VyaWYiPumAu+i+keS4juWTsuWtpue7k+iuuuOAgjwvdGV4dD48dGV4dCB4PSI0NTAiIHk9IjY3MSIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzI1MjMzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gU2FucyBDSksgU0MsIE1pY3Jvc29mdCBZYUhlaSwgV2VuUXVhbllpIE1pY3JvIEhlaSwgc2Fucy1zZXJpZiI+5Y+v6KeC5a+f55qE5Yaz562W5LiN562J5LqO5pyJ5YWF5YiG5L6d5o2u55qE5q+U6L6D5Yik5pat44CCPC90ZXh0Pjx0ZXh0IHg9IjQ1MCIgeT0iNzAwIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMjUyMzMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBTYW5zIENKSyBTQywgTWljcm9zb2Z0IFlhSGVpLCBXZW5RdWFuWWkgTWljcm8gSGVpLCBzYW5zLXNlcmlmIj7kurrlt6Xmmbrog73ns7vnu5/lj6/og73pgInmi6nkuIDkuKrliqjkvZzvvIzljbTmnKo8L3RleHQ+PHRleHQgeD0iNDUwIiB5PSI3MjkiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiMyNTIzMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIFNhbnMgQ0pLIFNDLCBNaWNyb3NvZnQgWWFIZWksIFdlblF1YW5ZaSBNaWNybyBIZWksIHNhbnMtc2VyaWYiPuivgeaYjuWug+S8mOS6juWPpuS4gOWKqOS9nOOAgui/meW5tuS4jeaEj+WRs+edgDwvdGV4dD48dGV4dCB4PSI0NTAiIHk9Ijc1OCIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzI1MjMzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gU2FucyBDSksgU0MsIE1pY3Jvc29mdCBZYUhlaSwgV2VuUXVhbllpIE1pY3JvIEhlaSwgc2Fucy1zZXJpZiI+6KKr6YCJ5Yqo5L2c6L6D5beu44CCPC90ZXh0PjwvZz48L3N2Zz4="/><figcaption>图 1：算法选择不等于已证明偏好。</figcaption></figure>
+<!-- RESEARCH QUESTIONS -->
+<section id="research-questions">
+<h2>在归属偏好之前，必须证明什么？</h2><p>首先，必须区分选择事件与比较结果。算法可能依据启发式方法、搜索预算、平局处理规则或完整比较而返回某个选项。仅观察输出，无法判定其中哪一种机制发挥了作用。因此，偏好归属必须事先明确比较标准和可采纳证据。</p><p>其次，未被显式访问的备选方案不等于已被否定，也不必然意味着比较尚未解决。有效的上下界或其他证书可能在不逐一枚举的情况下解决比较。反过来，即使访问了所有备选方案，也不能仅凭访问次数证明比较正确。覆盖范围、比较是否解决以及计算是否正确，是不同性质。</p><p>最后，证明一个方案优于某个竞争方案，不等于证明它优于全部可采纳方案。全局最优性要求对每个相关竞争方案提供充分比较依据，并明确目标函数、可采纳性和严格性的条件。</p>
+<!-- QUESTION 1 -->
+<details class="research-accordion">
+<summary>
+<span class="question-number">01</span>
+<span>
+            What can be established from an observed
+            algorithmic decision?
+          </span>
+</summary>
+<div class="accordion-content">
+<p>观察到的算法决策只能直接说明程序选择了哪个动作，不能自动说明选择依据、所有备选方案是否得到适当处理，或所选动作是否具有全局最优性。</p>
+<p>核心的哲学与计算区分可以用下列公式表示：</p>
+<div class="scientific-formula">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<menclose notation="box">
+<mrow>
+<msub>
+<mi mathvariant="normal">Selected</mi>
+<mi>h</mi>
+</msub>
+<mo>(</mo><mi>b</mi><mo>)</mo>
+<mo>⊭</mo>
+<msubsup>
+<mi>DP</mi><mi>h</mi><mi>C</mi>
+</msubsup>
+<mo>(</mo><mi>b</mi><mo>,</mo>
+<mi>a</mi><mo>)</mo>
+</mrow>
+</menclose>
+</math>
+</div>
+<p>选择本身并不在逻辑上蕴含已证明偏好。要合理地归属偏好，必须有与指定比较标准一致的证据。</p>
+</div>
+</details>
+<!-- QUESTION 2 -->
+<details class="research-accordion">
+<summary>
+<span class="question-number">02</span>
+<span>
+            Under what conditions does computational
+            evidence support claims of completeness
+            or optimality?
+          </span>
+</summary>
+<div class="accordion-content">
+<p>只有当相关搜索空间已经通过穷尽检查或有效排除得到充分覆盖时，计算证据才能支持完备性结论。</p>
+<p>最优性需要更强的证据：必须证明在声明的目标下，没有任何可采纳备选方案优于所选方案。</p>
+<p>对于最大化问题，下列条件是一项充分的认证条件：</p>
+<div class="scientific-formula">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<menclose notation="box">
+<mrow>
+<mo>∀</mo>
+<mi>a</mi><mo>∈</mo>
+<mi>A</mi><mo>(</mo><mi>s</mi><mo>)</mo>
+<mo>∖</mo>
+<mo>{</mo><mi>b</mi><mo>}</mo>
+<mo>,</mo>
+<mspace width="0.5em"></mspace>
+<mi>L</mi><mo>(</mo><mi>b</mi><mo>)</mo>
+<mo>≥</mo>
+<mi>U</mi><mo>(</mo><mi>a</mi><mo>)</mo>
+</mrow>
+</menclose>
+</math>
+</div>
+<p>其中 A(s) 是全部可采纳动作的集合，L(b) 是所选动作 b 的有效下界，U(a) 是竞争动作 a 的有效上界。只有在所有可采纳动作上这些界都有效时，才可据此证明全局最优性。</p>
+<p>只有当上下界覆盖全部可采纳动作且保持有效时，这一条件才能证明全局最优性；对少数样本成立并不足够。</p>
+<p>穷尽探索并非总是必要的。有效的数学证据有时能够排除全部尚未观察的反例。</p>
+</div>
+</details>
+<!-- QUESTION 3 -->
+<details class="research-accordion">
+<summary>
+<span class="question-number">03</span>
+<span>
+            How can verification distinguish a
+            successful execution from a
+            justified conclusion?
+          </span>
+</summary>
+<div class="accordion-content">
+<p>成功执行证明算法完成了某次过程并产生了输出，却不自动证明其比较结论正确。</p>
+<p>验证必须分别确认：证据可采纳、相关比较确已解决，以及结论没有超出已证明的范围。</p>
+<p>The fundamental inference is:</p>
+<div class="scientific-formula">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<menclose notation="box">
+<mfrac>
+<mtext>
+                    Valid comparative evidence and
+                    satisfied attribution conditions
+                  </mtext>
+<mtext>
+                    Justified preference attribution
+                  </mtext>
+</mfrac>
+</menclose>
+</math>
+</div>
+<p>相关可执行验证器将这些区分落实为明确的检查义务；其正确性仍取决于实现和输入模型的假设。</p>
+<p>哲学与计算层面的原则是：执行成功只证明程序实际完成了什么，不能直接证明其选择具有充分的比较依据。</p>
+</div>
+</details>
+</section><figure class="rcdp-historical-figure" id="rcdp-original-figure-2"><img alt="图 2：已解决比较的三种结果及严格偏好的条件。" decoding="async" loading="eager" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5MDAiIGhlaWdodD0iMTA1MCIgdmlld0JveD0iMCAwIDkwMCAxMDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+PHRpdGxlIGlkPSJ0aXRsZSI+5Zu+IDI8L3RpdGxlPjxkZXNjIGlkPSJkZXNjIj7lt7Lop6PlhrPnmoTmr5TovoPlj6/og73mlK/mjIEgYuOAgeaUr+aMgSBhIOaIluihqOaYjuS4pOiAheebuOetie+8m+WPquacieS4peagvOaUr+aMgSBiIOeahOe7k+aenOiDveWkn+ivgeaYjiBiIOeahOS4peagvOWBj+WlveOAgjwvZGVzYz48ZGVmcz48bWFya2VyIGlkPSJhcnJvdyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI5IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI3IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMEwxMCA1TDAgMTBaIiBmaWxsPSIjNTYyYzgyIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSI5MDAiIGhlaWdodD0iMTA1MCIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iRGVqYVZ1IFNhbnMsIEFyaWFsLCBzYW5zLXNlcmlmIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLC0yNSkiPjxyZWN0IHg9IjE4NSIgeT0iNzUiIHdpZHRoPSI1MzAiIGhlaWdodD0iNzAiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNTYyYzgyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI0NTAuMCIgeT0iMTE5LjAiIGZvbnQtc2l6ZT0iMTkiIGZpbGw9IiM1NjJjODIiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBTYW5zIENKSyBTQywgTWljcm9zb2Z0IFlhSGVpLCBXZW5RdWFuWWkgTWljcm8gSGVpLCBzYW5zLXNlcmlmIj7og73lpJ/op6PlhrPmr5TovoPnmoTor4Hmja48L3RleHQ+PHBhdGggZD0iTTQ1MCAxNDUgTDE1NSAyMDAiIHN0cm9rZT0iIzU2MmM4MiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTQ1MCAxNDUgTDQ1MCAyMDAiIHN0cm9rZT0iIzU2MmM4MiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTQ1MCAxNDUgTDc0NSAyMDAiIHN0cm9rZT0iIzU2MmM4MiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIi8+PHJlY3QgeD0iMjgiIHk9IjIwNSIgd2lkdGg9IjI1NCIgaGVpZ2h0PSIxMDAiIHJ4PSIxMiIgZmlsbD0iI2VhZTNmMiIgc3Ryb2tlPSIjMjM2YjU1IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxNTUuMCIgeT0iMjUwLjAiIGZvbnQtc2l6ZT0iMjUiIGZpbGw9IiMyMzZiNTUiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBTYW5zIENKSyBTQywgTWljcm9zb2Z0IFlhSGVpLCBXZW5RdWFuWWkgTWljcm8gSGVpLCBzYW5zLXNlcmlmIj5iICZndDsgYTwvdGV4dD48dGV4dCB4PSIxNTUuMCIgeT0iMjgyLjAiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiMyNTIzMzIiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIFNhbnMgQ0pLIFNDLCBNaWNyb3NvZnQgWWFIZWksIFdlblF1YW5ZaSBNaWNybyBIZWksIHNhbnMtc2VyaWYiPuS4peagvOaUr+aMgSBiPC90ZXh0PjxyZWN0IHg9IjMyMyIgeT0iMjA1IiB3aWR0aD0iMjU0IiBoZWlnaHQ9IjEwMCIgcng9IjEyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM2ODY0NzQiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjQ1MC4wIiB5PSIyNTAuMCIgZm9udC1zaXplPSIyNSIgZmlsbD0iIzY4NjQ3NCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIFNhbnMgQ0pLIFNDLCBNaWNyb3NvZnQgWWFIZWksIFdlblF1YW5ZaSBNaWNybyBIZWksIHNhbnMtc2VyaWYiPmIgPSBhPC90ZXh0Pjx0ZXh0IHg9IjQ1MC4wIiB5PSIyODIuMCIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzI1MjMzMiIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gU2FucyBDSksgU0MsIE1pY3Jvc29mdCBZYUhlaSwgV2VuUXVhbllpIE1pY3JvIEhlaSwgc2Fucy1zZXJpZiI+5Lik6ICF55u4562JPC90ZXh0PjxyZWN0IHg9IjYxOCIgeT0iMjA1IiB3aWR0aD0iMjU0IiBoZWlnaHQ9IjEwMCIgcng9IjEyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM2ODY0NzQiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9Ijc0NS4wIiB5PSIyNTAuMCIgZm9udC1zaXplPSIyNSIgZmlsbD0iIzY4NjQ3NCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIFNhbnMgQ0pLIFNDLCBNaWNyb3NvZnQgWWFIZWksIFdlblF1YW5ZaSBNaWNybyBIZWksIHNhbnMtc2VyaWYiPmEgJmd0OyBiPC90ZXh0Pjx0ZXh0IHg9Ijc0NS4wIiB5PSIyODIuMCIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzI1MjMzMiIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gU2FucyBDSksgU0MsIE1pY3Jvc29mdCBZYUhlaSwgV2VuUXVhbllpIE1pY3JvIEhlaSwgc2Fucy1zZXJpZiI+5Lil5qC85pSv5oyBIGE8L3RleHQ+PHRleHQgeD0iNDUwIiB5PSIzNjUiIGZvbnQtc2l6ZT0iMjUiIGZpbGw9IiMyNTIzMzIiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIFNhbnMgQ0pLIFNDLCBNaWNyb3NvZnQgWWFIZWksIFdlblF1YW5ZaSBNaWNybyBIZWksIHNhbnMtc2VyaWYiPuS4ieenjee7k+aenOmDveiDveino+WGs+avlOi+g+OAgjwvdGV4dD48dGV4dCB4PSI0NTAiIHk9IjQwNyIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzU2MmM4MiIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIFNhbnMgQ0pLIFNDLCBNaWNyb3NvZnQgWWFIZWksIFdlblF1YW5ZaSBNaWNybyBIZWksIHNhbnMtc2VyaWYiPuWPquaciSBiICZndDsgYSDog73or4HmmI4gYiDnmoTkuKXmoLzlgY/lpb3jgII8L3RleHQ+PC9nPjxnIGZvbnQtZmFtaWx5PSJEZWphVnUgU2FucywgQXJpYWwsIHNhbnMtc2VyaWYiPjxwYXRoIGQ9Ik0zMiA0MzVIODY4IiBzdHJva2U9IiNkNWM5ZTIiLz48dGV4dCB4PSI0NTAiIHk9IjQ3MCIgZm9udC1zaXplPSIyNSIgZmlsbD0iIzU2MmM4MiIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIFNhbnMgQ0pLIFNDLCBNaWNyb3NvZnQgWWFIZWksIFdlblF1YW5ZaSBNaWNybyBIZWksIHNhbnMtc2VyaWYiPuWbviAyPC90ZXh0Pjx0ZXh0IHg9IjQ1MCIgeT0iNTEwIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMjUyMzMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBTYW5zIENKSyBTQywgTWljcm9zb2Z0IFlhSGVpLCBXZW5RdWFuWWkgTWljcm8gSGVpLCBzYW5zLXNlcmlmIj7lm77npLrlkIzkuIDmoIflh4bkuIvlt7Lop6PlhrPmr5TovoPnmoTkuInnp408L3RleHQ+PHRleHQgeD0iNDUwIiB5PSI1MzkiIGZvbnQtc2l6ZT0iMTUiIGZpbGw9IiMyNTIzMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIFNhbnMgQ0pLIFNDLCBNaWNyb3NvZnQgWWFIZWksIFdlblF1YW5ZaSBNaWNybyBIZWksIHNhbnMtc2VyaWYiPue7k+aenO+8mmIg5LyY5LqOIGHjgIHkuKTogIXnm7jnrYnmiJYgYSDkvJjkuo4gYuOAgjwvdGV4dD48dGV4dCB4PSI0NTAiIHk9IjU2OCIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzI1MjMzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gU2FucyBDSksgU0MsIE1pY3Jvc29mdCBZYUhlaSwgV2VuUXVhbllpIE1pY3JvIEhlaSwgc2Fucy1zZXJpZiI+5Y+q5pyJ56ys5LiA56eN57uT5p6c5Zyo5YW25LuW6K+B5o2u5p2h5Lu25ruh6Laz5pe2PC90ZXh0Pjx0ZXh0IHg9IjQ1MCIgeT0iNTk3IiBmb250LXNpemU9IjIwIiBmaWxsPSIjMjUyMzMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBTYW5zIENKSyBTQywgTWljcm9zb2Z0IFlhSGVpLCBXZW5RdWFuWWkgTWljcm8gSGVpLCBzYW5zLXNlcmlmIj7miY3og73or4HmmI4gYiDnmoTkuKXmoLzlgY/lpb3jgII8L3RleHQ+PHRleHQgeD0iNDUwIiB5PSI2MzgiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiM1NjJjODIiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBTYW5zIENKSyBTQywgTWljcm9zb2Z0IFlhSGVpLCBXZW5RdWFuWWkgTWljcm8gSGVpLCBzYW5zLXNlcmlmIj7pgLvovpHkuI7lk7Llrabnu5PorrrjgII8L3RleHQ+PHRleHQgeD0iNDUwIiB5PSI2NzEiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiMyNTIzMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIFNhbnMgQ0pLIFNDLCBNaWNyb3NvZnQgWWFIZWksIFdlblF1YW5ZaSBNaWNybyBIZWksIHNhbnMtc2VyaWYiPuW3suino+WGs+avlOi+g+aYr+S4peagvOW3suivgeaYjuWBj+WlveeahOW/heimgTwvdGV4dD48dGV4dCB4PSI0NTAiIHk9IjcwMCIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzI1MjMzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gU2FucyBDSksgU0MsIE1pY3Jvc29mdCBZYUhlaSwgV2VuUXVhbllpIE1pY3JvIEhlaSwgc2Fucy1zZXJpZiI+5L2G6Z2e5YWF5YiG5p2h5Lu244CC5Lq65bel5pm66IO957O757uf5b+F6aG75Yy65YiGPC90ZXh0Pjx0ZXh0IHg9IjQ1MCIgeT0iNzI5IiBmb250LXNpemU9IjIwIiBmaWxsPSIjMjUyMzMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBTYW5zIENKSyBTQywgTWljcm9zb2Z0IFlhSGVpLCBXZW5RdWFuWWkgTWljcm8gSGVpLCBzYW5zLXNlcmlmIj7op6PlhrPlhbPns7vkuI7or4HmmI7nibnlrprmlrnlkJHnmoTkvJjotormgKfjgII8L3RleHQ+PC9nPjwvc3ZnPg=="/><figcaption>图 2：已解决比较的三种结果及严格偏好的条件。</figcaption></figure>
+<!-- CENTRAL CONCLUSION -->
+<section id="scientific-conclusion">
+<h2>基础结果究竟证明了什么？</h2><p>基础结论是一项非蕴含结果：观察到选择事件，并不能单独推出已证明偏好。通过明确的反例模型，可以使“发生了选择”为真，而“存在可采纳的严格偏好证据”为假。</p>
+<div class="research-conclusion">
+<p>这一结论没有否定建设性的可能性：额外证据仍可证明偏好。真正的科学问题是识别哪些证据足以支持比较，以及结论在何种条件下成立。</p>
+<p>这项研究的贡献在于明确区分这些主张的逻辑边界，并说明需要哪些额外证据才能提出更强的结论。</p>
+</div>
+</section>
+<!-- PUBLICATION -->
+<section id="publication">
+<h2>原始科学出版物</h2>
+<h3>算法选择究竟证明了什么？</h3>
+<p class="metadata">
+<strong>Author:</strong>Nuño Valenzuela Alonso<br/>
+<strong>Research:</strong> Algorithmic Choice<br/>
+<strong>DOI:</strong>
+<a href="https://doi.org/10.5281/zenodo.23647211">
+          10.5281/zenodo.23647211
+        </a>
+</p>
+<p>
+        The full scientific paper is available
+        for reading below.
+      </p>
+<a class="button" href="../What_Does_an_Algorithmic_Choice_Demonstrate_nuno_valenzuela_doi_10.5281zenodo_23647211.pdf" id="download">
+        Read Full Scientific Paper (PDF)
+      </a>
+<a class="button secondary" href="https://zenodo.org/records/23647211" rel="noopener noreferrer" target="_blank">
+        View publication on Zenodo
+      </a>
+<p class="metadata">Zenodo 是开放获取的研究资料库。此链接指向第一篇论文的永久出版记录，其中包含 DOI 和相关出版信息。</p>
+<h3>完整论文</h3>
+<section aria-label="Full paper and publication records" class="rcdp-publication-access"><h3>论文全文与出版记录</h3><p>阅读完整论文或查阅其学术出版记录。</p><div class="rcdp-publication-buttons"><a href="../What_Does_an_Algorithmic_Choice_Demonstrate_nuno_valenzuela_doi_10.5281zenodo_23647211.pdf">阅读完整论文（PDF）</a><a href="https://doi.org/10.5281/zenodo.23647211" rel="noopener noreferrer" target="_blank">Zenodo / DOI</a><a href="https://philarchive.org/rec/VALWDA-2" rel="noopener noreferrer" target="_blank">PhilArchive</a><a href="https://philpapers.org/rec/VALWDA-2" rel="noopener noreferrer" target="_blank">PhilPapers</a><a href="https://www.researchgate.net/publication/416881019_What_Does_an_Algorithmic_Choice_Demonstrate" rel="noopener noreferrer" target="_blank">ResearchGate</a></div></section><iframe class="viewer" id="viewer" loading="lazy" src="../What_Does_an_Algorithmic_Choice_Demonstrate_nuno_valenzuela_doi_10.5281zenodo_23647211.pdf#view=FitH" title="What Does an Algorithmic Choice Demonstrate? Scientific Paper">
+</iframe>
+<p class="metadata">
+        If the embedded PDF viewer is unavailable,
+        use the PDF link above to open the document.
+      </p>
+</section>
+<section id="next-paper"><h2>相关出版物与后续研究</h2><p>第二篇论文从选择推论的局限出发，研究在明确数学假设下如何刻画严格比较与证据充分性。</p><a class="button" href="../What_does_a_computation_actually_prove.html">Read Paper 2: What does a computation actually prove?</a><div class="paper3-continuation" style="margin-top:20px;padding-top:18px;border-top:1px solid #E6DAEE"><p>第三篇论文展示存档的实证反例和数学证书，说明算法选择与部分证据分别能够、以及不能够支持哪些结论。</p><a class="button secondary" href="../An_Empirical_Demonstration_of_the_Limits_of_Algorithmic_Selection.html">Read Paper 3 — What does empirical evidence demonstrate about algorithmic choice?</a></div></section>
+<!-- KEYWORDS -->
+<section>
+<h2>研究关键词</h2>
+<p class="keywords">算法选择 · 已证明偏好 · 计算证据 · 形式化验证 · 人工智能</p>
+</section>
+<section id="rcdp-contextual-clarification"><h2>为什么计算结果不同于对结果的论证？</h2><p>计算历史可以证明程序产生了某个输出，却不能单独确定该输出在外部世界中意味着什么。系统可能选中客观上更好的方案，却尚未证明其优越性；缺少偏好证书也不能反过来证明所选方案较差。这两种推论都需要额外前提。</p><p>对于输出推荐、评分或排序的人工智能系统，同样必须区分结果、比较标准的适当性、观察是否充分以及外部解释是否有效。一个数字或排名不能自动证明这些条件。</p></section><section id="rcdp-later-research-context"><h2>从偏好归属到证据的边界</h2><p>选择与已证明偏好的区分引出了一个建设性问题：什么时候已有证据足以解决比较？相关数学研究考察不完整信息下的精确界、保留语义差异的表示，以及证书在不同情境之间转移的条件。</p><p>这些研究不是一项适用于全部人工智能系统的无条件定理。它们分别在不同模型中证明不同命题。共同的方法论原则是：公开主张的强度不能超过其证据和假设所允许的范围。</p></section><section class="rcdp-philosophy-section" id="philosophy"><h2>有充分依据的选择：认识论分析</h2><p>已证明偏好的哲学意义，在于区分一个可观察事件与赋予该事件特定意义的理由。选择是事件；比较论证则需要备选方案之间的关系、明确标准和可采纳证据。正确选择可能发生在尚未证明其优越性的情况下，错误选择也可能完全遵守程序既定规则。</p><p>不完整证据与冲突证据也应区分。缺乏支持不等于支持其否定；相互矛盾的报告不应在缺少解释的情况下被压缩为二元判断。四值证据语义可以保留这一区别，而数值比较定理研究的是相容补全下的取值关系。</p><p>更广泛的结论是：计算结果只确立其假设和可用证据所能支持的命题。将数学结论应用于真实人工智能系统，还必须独立证明数学模型忠实地描述了被评估系统。形式正确性与外部适用性不能混为一谈。</p><h3>真值与论证充分性有何区别？</h3><p>一个命题可以为真，但现有证据可能不足以证明它。真值关乎命题是否成立；论证充分性关乎观察与有效推理是否足以支持该断言。算法选择某个方案，不等于已经证明其优越性。</p><h3>为什么必须区分证据缺失与证据冲突？</h3><p>没有正反任何一方的支持，属于证据缺失；两种支持同时存在，属于证据冲突。Belnap–Dunn 四值逻辑能够保留这一区别，但不能据此自动判断来源可靠性或行动权限。</p><h3>观察表示能够保留什么信息？</h3><p>若两个底层状态产生相同观察，却在目标性质上不同，任何只依赖该观察的精确重建都会失败。这是指定表示的信息限制，不是对所有人工智能系统的普遍否定。</p><h3>为什么有充分依据的结论不自动授予行动权限？</h3><p>数学证书可以证明某项比较在特定假设下成立，但标准是否合法正当、机构是否授权、执行是否符合伦理与法律，都需要独立判断。形式正确性与行动权限属于不同层面。</p></section><section class="rcdp-advanced-results" id="rcdp-advanced-results"><h2>证据限制带来的数学结论</h2><p>后续数学结果进一步阐明了基础区分。在指定的区间乘积假设下，有限 MIN/MAX 表达式的精确端点分离刻画了所有相容赋值上的严格比较。这是一项建设性结果：即使信息不完整，也可能得到普遍有效的比较结论。</p><p>另一些结果涉及观察不可区分性。如果两个状态具有相同观察，却在待重建性质上不同，那么只接收该观察的程序不可能同时准确恢复两者的性质。相应的正向结果说明，在观察等价类上保持不变的性质何时能够通过观察映射进行抽象重建。</p><p>最后，证书转移的反例区分了局部证明有效性与其对另一文件、情境或主张的适用性。已验证的命题不会自动授权更广泛的解释。来源身份、数据忠实性和语义对应关系必须分别得到证明。</p><article class="rcdp-result-card" id="rcdp-advanced-1"><h3>选择并不构成偏好证明</h3><div aria-label="Selected(a) ⇏ DemonstratedPreference(a)" class="rcdp-equation" role="math">Selected(a) ⇏ DemonstratedPreference(a)</div><p>形式反例模型将可观察的选择与已证明的比较偏好区分开来。选择可以发生，而严格偏好的可采纳证据仍然不存在。</p><p class="rcdp-evidence-status"><strong>形式化状态：</strong>RCDPUniversalThesis.thesis；历史报告的形式化结果。本次编辑没有重新验证其当前编译状态。</p></article><article class="rcdp-result-card" id="rcdp-advanced-2"><h3>证据必须支持非空的实质性主张</h3><div aria-label="E ⊨ P  ⇔  Ω(E) ≠ ∅  ∧  ∀ω ∈ Ω(E), P(ω)" class="rcdp-equation" role="math">E ⊨ P  ⇔  Ω(E) ≠ ∅  ∧  ∀ω ∈ Ω(E), P(ω)</div><p>相容世界集合 Ω(E) 必须至少包含一个可采纳状态，且目标性质的解释必须在所有相关状态上明确。</p><p class="rcdp-evidence-status"><strong>形式化状态：</strong>研究主文件中的定义，并非新的 Lean 定理。</p></article><article class="rcdp-result-card" id="rcdp-advanced-3"><h3>不可区分的观察限制精确重建</h3><div aria-label="O(w₁) = O(w₂)  ∧  P(w₁) ≠ P(w₂)  ⇒  ¬∃h, ∀w, h(O(w)) = P(w)" class="rcdp-equation" role="math">O(w₁) = O(w₂)  ∧  P(w₁) ≠ P(w₂)  ⇒  ¬∃h, ∀w, h(O(w)) = P(w)</div><p>仅以观察为输入的函数无法恢复在观察相同、目标性质却不同的状态之间被抹去的区别。</p><p class="rcdp-evidence-status"><strong>形式化状态：</strong>观察碰撞定理；已有形式化审查记录，但尚待独立复现。</p></article></section><section class="rcdp-research-expansion rcdp-explained" id="rcdp-scientific-expansion"><h2>从算法选择到有充分依据的计算知识</h2><p>核心问题不仅是人工智能系统能否给出答案，更是现有证据允许我们对答案作出何种结论。被选方案、已解决的比较、形式证明和获得授权的行动，是不同层面的成就。下面六个问题依次解释相关数学结果及其边界。</p><h3>1. 为什么选择一个方案不能证明它更优？</h3><p>假设人工智能系统选择 b 而不是 a。选择是可观察事件，但系统可能采用启发式规则、固定优先级或未完成的搜索。这些事实本身都不足以证明 b 在指定标准下严格优于 a。要证明偏好，必须有可采纳且足以解决比较的证据。</p><div aria-label="Selected(h,b) ⇏ DemonstratedPreference(h,c,b,a)" class="math-note" role="math">Selected(h,b) ⇏ DemonstratedPreference(h,c,b,a)</div><ul><li>决策时可用的信息记为 h。</li><li>b 是被选方案，a 是比较对象。</li><li>c 是比较标准。</li><li>符号 ⇏ 表示选择本身并不在逻辑上蕴含已证明偏好。</li></ul><h4>为什么该蕴含不成立？</h4><p>考虑一个模型：系统确实选择了 b，但没有可采纳的证据证明 b 严格优于 a。于是选择命题为真，而已证明偏好命题为假。这个反例否定了普遍蕴含，却没有说明 b 必然较差，也没有否定通过额外证据证明偏好的可能性。</p><h3>2. 什么时候不完整证据仍能证明严格比较？</h3><p>基础限制引出了建设性问题：是否必须观察所有未知数值才能证明比较？不必。例如，有效证据若保证 a 的所有可能值不超过 4，而 b 的所有可能值不低于 7，那么所有相容补全都满足 a＜b。证明依赖有效的界，而非穷尽观察。</p><div aria-label="U_E(a) &lt; L_E(b) ⇒ ∀g∈D(E), V_g(a) &lt; V_g(b)" class="math-note" role="math">U_E(a) &lt; L_E(b) ⇒ ∀g∈D(E), V_g(a) &lt; V_g(b)</div><ul><li>E 表示已有证据；D(E) 是与证据相容的非空补全集合。</li><li>g 是其中一个相容补全。</li><li>V_g(a) 是在补全 g 下方案 a 的取值。</li><li>U_E(a) 是 a 的有效上界；L_E(b) 是 b 的有效下界。</li></ul><h4>如何利用上下界完成证明？</h4><p>对每个相容补全 g，上下界的有效性给出 V_g(a)≤U_E(a) 和 L_E(b)≤V_g(b)。若 U_E(a)&lt;L_E(b)，则 V_g(a)≤U_E(a)&lt;L_E(b)≤V_g(b)，从而对所有 g 有 V_g(a)&lt;V_g(b)。这是一般充分条件。有限 MIN/MAX 表达式的反向等价还要求受限语法、共享变量语义和完整区间乘积域。</p><h3>3. 证据缺失与证据冲突有何区别？</h3><p>人工智能系统可能同时收到支持命题及其否定的报告。这不同于完全没有信息。Belnap–Dunn 四值逻辑独立记录正面与反面支持，保留简单真/假标签可能抹去的区别。</p><div aria-label="T=(1,0)     F=(0,1)     B=(1,1)     N=(0,0)" class="math-note" role="math">T=(1,0)     F=(0,1)     B=(1,1)     N=(0,0)</div><ul><li>T：存在正面支持，但没有反面支持。</li><li>F：存在反面支持，但没有正面支持。</li><li>B：正面与反面支持同时存在。</li><li>N：两个方向的支持都不存在。</li></ul><p>信息序比较已积累的正反支持，真值序则比较支持的方向。这两种数学关系不能混为一谈。</p><h3>四值证据意味着什么？</h3><p>T 表示仅有正面支持，F 表示仅有反面支持，B 表示两者并存，N 表示两者均无。信息序比较支持信息的积累，真值序则比较支持方向；它们是不同的数学关系。四值不是概率尺度，也不自动构成行动授权。</p><div aria-label="O(w₁)=O(w₂) ∧ P(w₁)≠P(w₂) ⇒ no exact h satisfying h∘O=P" class="math-note" role="math">O(w₁)=O(w₂) ∧ P(w₁)≠P(w₂) ⇒ no exact h satisfying h∘O=P</div><ul><li>w₁ 和 w₂ 是两个可能的底层状态。</li><li>O 将状态映射为实际观察。</li><li>P 是需要重建的目标性质。</li><li>h 是仅以观察为输入的候选重建函数。</li></ul><h4>4. 观察无法恢复哪些信息？</h4><p>如果两个可能状态产生完全相同的观察，却在目标性质上不同，那么仅依赖观察的确定性程序对两者只能给出同一个输出。因此，它不可能同时准确重建两个不同的目标值。</p><h3>为什么精确重建会导致矛盾？</h3><p>假设存在精确重建函数 h，则 h(O(w₁))=P(w₁) 且 h(O(w₂))=P(w₂)。由于 O(w₁)=O(w₂)，函数 h 的输出必须相同，从而得到 P(w₁)=P(w₂)，与前提矛盾。限制来自指定观察所保留的信息，并非所有人工智能系统都无法进行重建。</p><div aria-label="[∀w∈Γ(E), P(w)] ∧ w_actual∈Γ(E) ⇒ P(w_actual)" class="math-note" role="math">[∀w∈Γ(E), P(w)] ∧ w_actual∈Γ(E) ⇒ P(w_actual)</div><ul><li>Γ(E) 是与证据相容的外部状态集合。</li><li>P 是对这些状态证明的性质。</li><li>w_actual 表示正在评估的真实状态。</li></ul><h4>5. 数学证明何时能够应用于真实系统？</h4><p>数学证明可以说明：在形式证据模型允许的全部状态中，某性质成立。但要把结论应用于真实人工智能系统，还需要独立证明真实状态属于这个相容集合。正确的形式推导不会自动提供这项外部前提。</p><h3>为什么第二个前提不可省略？</h3><p>只要独立证明真实状态属于 Γ(E)，就可以把关于 Γ(E) 中所有状态的普遍命题应用于真实状态。困难在于如何证明该成员关系。来源可能记录失真，证书也可能证明与外部主张不同的性质。来源忠实性与命题对应性必须分别核查。</p><div aria-label="∀x∈D, f_a(x)&lt;f_b(x) ⇔ minₓ∈D [f_b(x)−f_a(x)]&gt;0" class="math-note" role="math">∀x∈D, f_a(x)&lt;f_b(x) ⇔ minₓ∈D [f_b(x)−f_a(x)]&gt;0</div><ul><li>D 是非空紧致输入域。</li><li>f_a 和 f_b 是连续的实值输出函数。</li><li>两个输出都在同一个输入 x 上求值。</li><li>在所述假设下，两个输出之差取得最小值。</li></ul><h4>6. 什么时候能够对神经网络输出进行全域比较？</h4><p>神经网络可能对每个输入产生两个分数。检验有限样本不能证明一个分数始终较小。数学方法是考察同一输入上的联合差值，即两个输出函数之差。</p><h3>为什么取得的最小裕量可以完成证明？</h3><p>设 m(x)=f_b(x)−f_a(x)。若其最小值为正，则所有输入上都有 f_a(x)&lt;f_b(x)。反过来，若 m(x) 处处为正，并且连续性与非空紧致域保证最小值在某点取得，则该点的差值也为正。这个等价式不意味着任意训练后的神经网络已经具备完整可执行验证器。</p><p>科学原则是明确的：计算主张不能超出证据、假设和形式论证实际确立的范围。因此需要加强形式化验证与外部有效性审查，而不是否定计算本身。</p></section><section id="rcdp-verified-lean"><h2>形式化证明与可复核性</h2><p>以下形式化源代码记录了观察到的选择与有证据支持的偏好之间的区别，以及关于计算表示是否充分的相关结果。代码本身保持原样，以便逐项核查声明、证明和依赖关系。</p><details><summary>Selection, Resolved Comparison, and Demonstrated Preference | RCDP_Paper.lean</summary><p>SHA-256：b6603fd5dc8af5d0dd1dc6dc428901f8a447a6121fdfb2296a792c1eb6ac33c6｜7068 字节｜原始记录已核对文件哈希；本次未重新运行 Lean 编译。</p><a download="RCDP_Paper.lean" href="../lean/RCDP_Paper.lean">Download the original Lean source</a><button class="rcdp-copy-lean" type="button">Copy source code</button><pre class="rcdp-lean-source"><code>/-!
+RCDP_Paper.lean -- Lean 4 core, sin Mathlib, sin sorry/axiom/native_decide.
+Formalizacion de "What does an Algorithmic Choice demonstrate?" (Valenzuela, 2026).
+Status: NOT compiled.
+
+Cubre: Defs 4.1-4.6 (Selected, RC, DP, GDP, URC), Lema 5.1, Prop 5.2, Cor 5.4-5.6,
+no-implicaciones 6.1-6.5 (contramodelos explicitos) y Teorema 7.1.
+NO cubre: Cor 5.7 (cardinalidad; necesita conjuntos finitos) ni Teorema 7.3
+(minimax; necesita probabilidad real). Ninguno se presenta como formalizado aqui.
+
+Especializacion declarada: los resultados recognizados son Outcome = prefers | disprefers |
+tie | other, con `prefers` jugando el papel de "b ≻_C a". El informacion-estado h queda fijo
+(implicito) en el modelo.
+-/
+namespace RCDPPaper
+
+inductive Outcome where
+  | prefers | disprefers | tie | other
+
+/-- Estado de informacion h + estandar de comparacion C + instancia (para A*). -/
+structure Model (A K : Type) where
+  avail    : A → Prop                   -- A(s)
+  Cert     : K → Prop                   -- Cert(h)
+  selected : A → Prop                   -- Selected_h
+  visits   : A → Nat                    -- traza de visitas
+  rejected : A → Prop                   -- certificado explicito de rechazo
+  opt      : A → Prop                   -- A*(I)
+  adm      : K → A → A → Prop           -- Adm_C(κ; h, b, a)
+  resolve  : K → A → A → Option Outcome -- Resolve_C (parcial)
+
+namespace Model
+variable {A K : Type} (M : Model A K)
+
+def RC (b a : A) : Prop :=
+  ∃ κ, M.Cert κ ∧ M.adm κ b a ∧ ∃ o, M.resolve κ b a = some o
+
+def DP (b a : A) : Prop :=
+  ∃ κ, M.Cert κ ∧ M.adm κ b a ∧ M.resolve κ b a = some Outcome.prefers
+
+def GDP (b : A) : Prop := ∀ a, M.avail a → a ≠ b → M.DP b a
+
+def URCne (b : A) : Prop := ∃ a, M.avail a ∧ a ≠ b ∧ ¬ M.RC b a
+
+def IncompleteCoverage : Prop := ∃ a, M.avail a ∧ M.visits a = 0
+
+/-- Lema 5.1: DP ⊆ RC. -/
+theorem dp_implies_rc {b a : A} (h : M.DP b a) : M.RC b a := by
+  unfold DP at h
+  unfold RC
+  obtain ⟨κ, hc, ha, hr⟩ := h
+  exact ⟨κ, hc, ha, Outcome.prefers, hr⟩
+
+/-- Prop 5.2 (modus tollens sobre el lema). -/
+theorem not_rc_not_dp {b a : A} (h : ¬ M.RC b a) : ¬ M.DP b a :=
+  fun hd =&gt; h (M.dp_implies_rc hd)
+
+/-- Cor 5.4. -/
+theorem selected_not_dp {b a : A} (hs : M.selected b) (h : ¬ M.RC b a) :
+    M.selected b ∧ ¬ M.DP b a :=
+  ⟨hs, M.not_rc_not_dp h⟩
+
+/-- Cor 5.5: una alternativa sin resolver bloquea la preferencia global. -/
+theorem urc_blocks_gdp {b : A} (hu : M.URCne b) : ¬ M.GDP b := by
+  intro hg
+  unfold GDP at hg
+  unfold URCne at hu
+  obtain ⟨a, hav, hne, hnr⟩ := hu
+  exact M.not_rc_not_dp hnr (hg a hav hne)
+
+/-- Cor 5.6: la preferencia global exige resolucion completa. -/
+theorem gdp_requires_resolution {b : A} (hg : M.GDP b) : ¬ M.URCne b :=
+  fun hu =&gt; M.urc_blocks_gdp hu hg
+
+/-- Ejemplo 9.4: caso positivo. -/
+theorem positive_case {b a : A} (κ : K) (hc : M.Cert κ) (ha : M.adm κ b a)
+    (hr : M.resolve κ b a = some Outcome.prefers) : M.DP b a := by
+  unfold DP
+  exact ⟨κ, hc, ha, hr⟩
+
+end Model
+
+/-! ## Seccion 6: no-implicaciones semanticas (contramodelos del Apendice B) -/
+
+def noEvidence : Model Bool Unit where
+  avail    := fun _ =&gt; True
+  Cert     := fun _ =&gt; False
+  selected := fun x =&gt; x = true
+  visits   := fun _ =&gt; 0
+  rejected := fun _ =&gt; False
+  opt      := fun _ =&gt; True
+  adm      := fun _ _ _ =&gt; True
+  resolve  := fun _ _ _ =&gt; none
+
+/-- Prop 6.1 (B1): seleccion sin preferencia demostrada. -/
+theorem selection_insufficient :
+    ∃ M : Model Bool Unit, M.selected true ∧ ¬ M.DP true false := by
+  refine ⟨noEvidence, rfl, ?_⟩
+  intro h
+  unfold Model.DP at h
+  obtain ⟨κ, hc, _⟩ := h
+  exact hc
+
+def boundModel : Model Bool Unit where
+  avail    := fun _ =&gt; True
+  Cert     := fun _ =&gt; True
+  selected := fun x =&gt; x = true
+  visits   := fun _ =&gt; 0
+  rejected := fun _ =&gt; False
+  opt      := fun _ =&gt; True
+  adm      := fun _ _ _ =&gt; True
+  resolve  := fun _ _ _ =&gt; some Outcome.prefers
+
+/-- Prop 6.2 (B2): no visitada pero resuelta. -/
+theorem unvisited_but_resolved :
+    ∃ M : Model Bool Unit, M.visits false = 0 ∧ M.RC true false := by
+  refine ⟨boundModel, rfl, ?_⟩
+  unfold Model.RC
+  exact ⟨(), True.intro, True.intro, Outcome.prefers, rfl⟩
+
+/-- Prop 6.3 (B3): no visitada pero no rechazada. -/
+theorem unvisited_not_rejected :
+    ∃ M : Model Bool Unit, M.visits false = 0 ∧ ¬ M.rejected false :=
+  ⟨noEvidence, rfl, fun h =&gt; h⟩
+
+/-- Prop 6.4 (B4): el maximizador local no es optimo estrategico. -/
+theorem local_max_not_optimal :
+    ∃ (Es : Bool → Nat) (O : Bool → Prop) (a : Bool),
+      (∀ x, Es x ≤ Es a) ∧ ¬ O a :=
+  ⟨fun _ =&gt; 0, fun x =&gt; x = true, false, fun _ =&gt; Nat.le_refl _,
+   fun h =&gt; by
+     have h' : false = true := h
+     cases h'⟩
+
+def partialCoverage : Model Bool Unit where
+  avail    := fun _ =&gt; True
+  Cert     := fun _ =&gt; False
+  selected := fun x =&gt; x = true
+  visits   := fun x =&gt; cond x 1 0
+  rejected := fun _ =&gt; False
+  opt      := fun x =&gt; x = true
+  adm      := fun _ _ _ =&gt; True
+  resolve  := fun _ _ _ =&gt; none
+
+def fullCoverage : Model Bool Unit where
+  avail    := fun _ =&gt; True
+  Cert     := fun _ =&gt; False
+  selected := fun x =&gt; x = true
+  visits   := fun _ =&gt; 1
+  rejected := fun _ =&gt; False
+  opt      := fun x =&gt; x = false
+  adm      := fun _ _ _ =&gt; True
+  resolve  := fun _ _ _ =&gt; none
+
+/-- Prop 6.5 (B5): cobertura incompleta sin error estrategico. -/
+theorem incomplete_not_error :
+    ∃ (M : Model Bool Unit) (b : Bool),
+      M.selected b ∧ M.IncompleteCoverage ∧ M.opt b := by
+  refine ⟨partialCoverage, true, rfl, ?_, rfl⟩
+  unfold Model.IncompleteCoverage
+  exact ⟨false, True.intro, rfl⟩
+
+/-- Prop 6.5 (B6): cobertura completa con error estrategico. -/
+theorem complete_not_correct :
+    ∃ (M : Model Bool Unit) (b : Bool),
+      M.selected b ∧ ¬ M.IncompleteCoverage ∧ ¬ M.opt b := by
+  refine ⟨fullCoverage, true, rfl, ?_, ?_⟩
+  · intro h
+    unfold Model.IncompleteCoverage at h
+    obtain ⟨a, _, hv⟩ := h
+    have h10 : (1 : Nat) = 0 := hv
+    exact absurd h10 (by decide)
+  · intro h
+    have h' : true = false := h
+    cases h'
+
+/-! ## Seccion 7: Teorema 7.1 (no identificabilidad) -/
+
+def UBAI {I A : Type} (opt : I → A → Prop) (compat : I → Prop) : Prop :=
+  ∃ x, ∀ i, compat i → opt i x
+
+theorem nonidentifiability {I A : Type} (opt : I → A → Prop) (compat : I → Prop)
+    (im ip : I) (hm : compat im) (hp : compat ip)
+    (hdisj : ∀ x, ¬ (opt im x ∧ opt ip x)) :
+    ¬ UBAI opt compat := by
+  intro h
+  unfold UBAI at h
+  obtain ⟨x, hx⟩ := h
+  exact hdisj x ⟨hx im hm, hx ip hp⟩
+
+#print axioms Model.dp_implies_rc
+#print axioms Model.not_rc_not_dp
+#print axioms Model.urc_blocks_gdp
+#print axioms Model.gdp_requires_resolution
+#print axioms selection_insufficient
+#print axioms unvisited_but_resolved
+#print axioms unvisited_not_rejected
+#print axioms local_max_not_optimal
+#print axioms incomplete_not_error
+#print axioms complete_not_correct
+#print axioms nonidentifiability
+
+end RCDPPaper
+</code></pre></details><details><summary>Representation Adequacy and Universal Minimality | RCDP_UniversalMinimality.lean</summary><p>SHA-256：b3c9e45490dcb0b791c0425334dd34dd59d05cfdf528b01f24054039b08a3a17｜8215 字节｜原始记录已核对文件哈希；本次未重新运行 Lean 编译。</p><a download="RCDP_UniversalMinimality.lean" href="../lean/RCDP_UniversalMinimality.lean">Download the original Lean source</a><button class="rcdp-copy-lean" type="button">Copy source code</button><pre class="rcdp-lean-source"><code>/-
+  RCDP/UniversalMinimality.lean
+  Lean 4, solo núcleo (sin Mathlib). Sin `axiom`, sin `sorry`, sin `native_decide`.
+  Único uso de elección: `Classical.choice`, en `univMinimal_iff_kernel`.
+
+  QUÉ DEMUESTRA
+  Para una semántica W dada de antemano y CUALQUIER representación r:
+
+      r es universalmente mínima  ↔  r es adecuada  ∧  r es parsimoniosa
+
+  donde las dos condiciones de la derecha solo mencionan a W y a r:
+    Adequate     : r no mezcla casos semánticamente distintos      (obligación 4)
+    Parsimonious : r no separa casos semánticamente equivalentes   (obligación 5)
+
+  ANTI-CIRCULARIDAD
+  * W es un parámetro: ninguna definición ni teorema usa las definiciones de RC–DP.
+    Para RC–DP, defina W en un archivo que NO importe nada de RC–DP.
+  * No se cuentan máscaras, estados ni dimensiones.
+  * `rcdp_universal_semantic_minimality` recibe Adequate y Parsimonious como
+    HIPÓTESIS. No las convierta en `axiom`: son las dos obligaciones abiertas.
+
+  ANTI-TAUTOLOGÍA
+  * La sección `Toy` demuestra que los predicados discriminan: hay una
+    representación exacta pero no mínima, una mínima, y una no exacta.
+-/
+
+namespace RCDP
+
+universe u v w
+
+variable {Q : Type u} {C : Type v}
+
+/-! ## 0. Definiciones (sin ninguna referencia a RC–DP) -/
+
+/-- Indistinguibilidad semántica: mismos veredictos en todos los contextos. -/
+def SemEq (W : C → Q → Prop) (q₁ q₂ : Q) : Prop :=
+  ∀ c, W c q₁ ↔ W c q₂
+
+/-- Exactitud contextual: existe un verificador `V` que solo ve `O q` y acierta `W`. -/
+def Exact (W : C → Q → Prop) {R : Type w} (O : Q → R) : Prop :=
+  ∃ V : C → R → Prop, ∀ c q, V c (O q) ↔ W c q
+
+/-- Representación semántica de referencia: el perfil de justificación de cada caso.
+    Es un objeto de comparación, NO lo que se certifica. -/
+def Sem (W : C → Q → Prop) (q : Q) : C → Prop :=
+  fun c =&gt; W c q
+
+/-- Obligación 4 (adecuación): `r` no mezcla casos semánticamente distintos. -/
+def Adequate (W : C → Q → Prop) {R : Type w} (r : Q → R) : Prop :=
+  ∀ q₁ q₂, r q₁ = r q₂ → SemEq W q₁ q₂
+
+/-- Obligación 5 (parsimonia): `r` no separa casos semánticamente equivalentes. -/
+def Parsimonious (W : C → Q → Prop) {R : Type w} (r : Q → R) : Prop :=
+  ∀ q₁ q₂, SemEq W q₁ q₂ → r q₁ = r q₂
+
+/-- Minimalidad universal: `M` es exacta y se factoriza a través de TODA
+    representación exacta `O` (con valores en `Type v`, el universo de los contextos). -/
+def UnivMinimal (W : C → Q → Prop) {R : Type w} (M : Q → R) : Prop :=
+  Exact W M ∧
+    ∀ (S : Type v) (O : Q → S), Exact W O → ∃ h : S → R, ∀ q, M q = h (O q)
+
+/-! ## 1. Necesidad universal (y su recíproca) — obligaciones 1 y 3 -/
+
+/-- Todo verificador exacto separa los casos que la semántica distingue. -/
+theorem exact_necessary {W : C → Q → Prop} {R : Type w} {O : Q → R}
+    (h : Exact W O) : ∀ q₁ q₂, O q₁ = O q₂ → SemEq W q₁ q₂ := by
+  obtain ⟨V, hV⟩ := h
+  intro q₁ q₂ heq c
+  calc W c q₁ ↔ V c (O q₁) := (hV c q₁).symm
+    _ ↔ V c (O q₂) := by rw [heq]
+    _ ↔ W c q₂ := hV c q₂
+
+/-- Recíproca: basta no mezclar casos distintos para tener un verificador exacto. -/
+theorem exact_of_kernel {W : C → Q → Prop} {R : Type w} (O : Q → R)
+    (h : ∀ q₁ q₂, O q₁ = O q₂ → SemEq W q₁ q₂) : Exact W O := by
+  refine ⟨fun c r =&gt; ∃ q, O q = r ∧ W c q, fun c q =&gt; ?_⟩
+  constructor
+  · rintro ⟨q', hq', hw⟩
+    exact (h q' q hq' c).mp hw
+  · intro hw
+    exact ⟨q, rfl, hw⟩
+
+/-- Límite inferior universal: si la semántica distingue dos casos, toda
+    representación exacta también los distingue. -/
+theorem lower_bound {W : C → Q → Prop} {R : Type w} {O : Q → R}
+    (h : Exact W O) {q₁ q₂ : Q} (hne : ¬ SemEq W q₁ q₂) : O q₁ ≠ O q₂ :=
+  fun heq =&gt; hne (exact_necessary h q₁ q₂ heq)
+
+/-- Adecuación equivale a exactitud. -/
+theorem adequate_iff_exact (W : C → Q → Prop) {R : Type w} (r : Q → R) :
+    Adequate W r ↔ Exact W r :=
+  ⟨fun h =&gt; exact_of_kernel r h, fun h =&gt; exact_necessary h⟩
+
+/-! ## 2. La representación de referencia es exacta -/
+
+theorem exact_Sem (W : C → Q → Prop) : Exact W (Sem W) :=
+  ⟨fun c f =&gt; f c, fun _ _ =&gt; Iff.rfl⟩
+
+theorem sem_eq_iff {W : C → Q → Prop} {q₁ q₂ : Q} :
+    Sem W q₁ = Sem W q₂ ↔ SemEq W q₁ q₂ :=
+  ⟨fun h c =&gt; Iff.of_eq (congrFun h c),
+   fun h =&gt; funext fun c =&gt; propext (h c)⟩
+
+/-! ## 3. Criterio de minimalidad universal -/
+
+/-- `M` es universalmente mínima si y solo si su núcleo coincide con la
+    equivalencia semántica. -/
+theorem univMinimal_iff_kernel [Nonempty Q] (W : C → Q → Prop) {R : Type w}
+    (M : Q → R) :
+    UnivMinimal W M ↔ ∀ q₁ q₂, M q₁ = M q₂ ↔ SemEq W q₁ q₂ := by
+  constructor
+  · rintro ⟨hex, huniv⟩ q₁ q₂
+    constructor
+    · exact exact_necessary hex q₁ q₂
+    · intro hs
+      obtain ⟨h, hh⟩ := huniv (C → Prop) (Sem W) (exact_Sem W)
+      rw [hh q₁, hh q₂, sem_eq_iff.mpr hs]
+  · intro hk
+    refine ⟨exact_of_kernel M (fun q₁ q₂ h =&gt; (hk q₁ q₂).mp h), ?_⟩
+    intro S O hO
+    obtain ⟨q₀⟩ := (inferInstance : Nonempty Q)
+    classical
+    refine ⟨fun s =&gt; if hs : ∃ q, O q = s then M (Classical.choose hs) else M q₀,
+            fun q =&gt; ?_⟩
+    have hq : ∃ q', O q' = O q := ⟨q, rfl⟩
+    show M q = if hs : ∃ q', O q' = O q then M (Classical.choose hs) else M q₀
+    rw [dif_pos hq]
+    exact ((hk _ _).mpr (exact_necessary hO _ _ (Classical.choose_spec hq))).symm
+
+/-- Las dos obligaciones abiertas de RC–DP, y nada más, caracterizan la minimalidad. -/
+theorem univMinimal_iff_obligations [Nonempty Q] (W : C → Q → Prop) {R : Type w}
+    (r : Q → R) :
+    UnivMinimal W r ↔ Adequate W r ∧ Parsimonious W r := by
+  rw [univMinimal_iff_kernel W r]
+  constructor
+  · intro hk
+    exact ⟨fun q₁ q₂ h =&gt; (hk q₁ q₂).mp h, fun q₁ q₂ hs =&gt; (hk q₁ q₂).mpr hs⟩
+  · intro ⟨h4, h5⟩ q₁ q₂
+    exact ⟨h4 q₁ q₂, h5 q₁ q₂⟩
+
+/-- Teorema objetivo. `rcdp` es la representación OPERACIONAL de RC–DP y `W` la
+    semántica INDEPENDIENTE. `adecuacion` y `parsimonia` deben demostrarse para el
+    RC–DP concreto; aquí son hipótesis a propósito. -/
+theorem rcdp_universal_semantic_minimality [Nonempty Q] (W : C → Q → Prop)
+    {R : Type w} (rcdp : Q → R)
+    (adecuacion : Adequate W rcdp) (parsimonia : Parsimonious W rcdp) :
+    UnivMinimal W rcdp :=
+  (univMinimal_iff_obligations W rcdp).mpr ⟨adecuacion, parsimonia⟩
+
+end RCDP
+
+/-! ## 4. No vacuidad: los predicados discriminan -/
+
+namespace Toy
+open RCDP
+
+/-- Semántica de juguete: solo importa la primera coordenada. -/
+def W (c : Bool) (q : Bool × Bool) : Prop := q.1 = c
+
+/-- `Prod.fst` es universalmente mínima. -/
+theorem fst_universally_minimal :
+    UnivMinimal W (Prod.fst : Bool × Bool → Bool) := by
+  haveI : Nonempty (Bool × Bool) := ⟨(true, true)⟩
+  refine (univMinimal_iff_kernel W _).mpr fun q₁ q₂ =&gt; ⟨fun h c =&gt; ?_, fun hs =&gt; ?_⟩
+  · simp only [W]
+    rw [h]
+  · exact Eq.symm ((hs q₁.1).mp rfl)
+
+/-- `id` es exacta (sabe todo)... -/
+theorem id_exact : Exact W (id : Bool × Bool → Bool × Bool) :=
+  ⟨fun c q =&gt; q.1 = c, fun _ _ =&gt; Iff.rfl⟩
+
+/-- ...pero NO es parsimoniosa: separa casos semánticamente equivalentes. -/
+theorem id_not_parsimonious : ¬ Parsimonious W (id : Bool × Bool → Bool × Bool) := by
+  intro h
+  have h' := h (true, true) (true, false) (fun c =&gt; by simp [W])
+  simp at h'
+
+/-- Una representación que olvida demasiado NO es exacta. -/
+theorem const_not_exact : ¬ Exact W (fun _ : Bool × Bool =&gt; ()) := by
+  intro h
+  have h' := exact_necessary h (true, true) (false, true) rfl true
+  simp [W] at h'
+
+end Toy
+
+/-! ## 5. Comprobación de axiomas (deben salir solo propext/Classical.choice/Quot.sound) -/
+#print axioms RCDP.exact_necessary
+#print axioms RCDP.exact_of_kernel
+#print axioms RCDP.univMinimal_iff_kernel
+#print axioms RCDP.rcdp_universal_semantic_minimality
+#print axioms Toy.fst_universally_minimal
+#print axioms Toy.id_not_parsimonious
+#print axioms Toy.const_not_exact
+</code></pre></details></section></main>
+<footer>
+<strong>Algorithmic Choice</strong><br/>
+    Nuno Valenzuela Alonso · 2026<br/>
+<a href="https://doi.org/10.5281/zenodo.23647211">
+      DOI: 10.5281/zenodo.23647211
+    </a>
+<div class="rcdp-identity-footer"><span>Nuño Valenzuela Alonso</span><a href="https://orcid.org/0009-0001-6897-3912" rel="noopener noreferrer" target="_blank">ORCID 0009-0001-6897-3912</a><span aria-label="Spain and European Union, geographical context">🇪🇸  🇪🇺</span></div></footer>
+<script>document.querySelectorAll("#rcdp-verified-lean .rcdp-copy-lean").forEach(b=>b.addEventListener("click",async()=>{const t=b.parentElement.querySelector("code").textContent;try{await navigator.clipboard.writeText(t);b.textContent="Copied";}catch(e){const sel=window.getSelection();const r=document.createRange();r.selectNodeContents(b.parentElement.querySelector("code"));sel.removeAllRanges();sel.addRange(r);b.textContent="Select and copy (Ctrl+C)";}}));</script><script>
+    const pdf =
+      "What_Does_an_Algorithmic_Choice_Demonstrate_nuno_valenzuela_doi_10.5281zenodo_23647211.pdf";
+
+    const pdfUrl = encodeURI(pdf);
+
+    document.getElementById("viewer").src = pdfUrl;
+    document.getElementById("download").href = pdfUrl;
+  </script><script>document.getElementById('rcdp-global-language').addEventListener('change',function(){if(this.value)window.location.assign(this.value);});</script></body>
+</html>
