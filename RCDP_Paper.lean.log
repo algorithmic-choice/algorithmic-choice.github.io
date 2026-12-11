@@ -1,0 +1,14 @@
+$ /root/.elan/bin/lake env lean RCDP_Paper.lean
+'RCDPPaper.Model.dp_implies_rc' does not depend on any axioms
+'RCDPPaper.Model.not_rc_not_dp' does not depend on any axioms
+'RCDPPaper.Model.urc_blocks_gdp' does not depend on any axioms
+'RCDPPaper.Model.gdp_requires_resolution' does not depend on any axioms
+'RCDPPaper.selection_insufficient' does not depend on any axioms
+'RCDPPaper.unvisited_but_resolved' does not depend on any axioms
+'RCDPPaper.unvisited_not_rejected' does not depend on any axioms
+'RCDPPaper.local_max_not_optimal' does not depend on any axioms
+'RCDPPaper.incomplete_not_error' does not depend on any axioms
+'RCDPPaper.complete_not_correct' does not depend on any axioms
+'RCDPPaper.nonidentifiability' does not depend on any axioms
+
+EXIT: 0

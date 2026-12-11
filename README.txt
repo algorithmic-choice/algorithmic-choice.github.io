@@ -1,0 +1,1 @@
+Overlay this patch onto the existing multilingual repository; do not delete existing pages or PDFs. Only English index is updated. Original sources and supplied logs preserved. Browser rendering and external links not tested. No local Lean execution.

@@ -1,0 +1,18 @@
+$ /root/.elan/bin/lake env lean RCDP_ADVERSARIAL_TRANSPORT_20261118.lean
+RCDPAdversarialTransport.safe_transport.{u, v} {W : Type u} {V : Type v} (sourceA sourceP : W → Prop)
+  (targetA targetP : V → Prop) (map : V → W) (hs : Warrant sourceA sourceP)
+  (hSim : Simulates sourceA sourceP targetA targetP map) (hne : ∃ v, targetA v) : Warrant targetA targetP
+RCDPAdversarialTransport.metadata_only_transfer_refuted :
+  ¬∀ (a b : Artifact), SameVisible a b → ArtifactWarrant a → ArtifactWarrant b
+RCDPAdversarialTransport.no_sound_unconditional_reuse (reuse : Artifact → Artifact → Bool)
+  (hSound : ∀ (a b : Artifact), reuse a b = true → ArtifactWarrant a → ArtifactWarrant b) :
+  reuse original changed ≠ true
+'RCDPAdversarialTransport.safe_transport' does not depend on any axioms
+'RCDPAdversarialTransport.visible_unchanged' does not depend on any axioms
+'RCDPAdversarialTransport.original_warrant' does not depend on any axioms
+'RCDPAdversarialTransport.changed_not_warrant' does not depend on any axioms
+'RCDPAdversarialTransport.metadata_only_transfer_refuted' does not depend on any axioms
+'RCDPAdversarialTransport.no_sound_unconditional_reuse' does not depend on any axioms
+"4.30.0"
+
+EXIT: 0

@@ -1,0 +1,42 @@
+[
+  {
+    "file": "RCDP_ADVERSARIAL_TRANSPORT_20261118.lean",
+    "sha256": "bc8b517e3c25865d475dca6b37940103579f2d569b172db2c2b58273ebd8d8b1",
+    "compilation": "PASS",
+    "exit_code": 0,
+    "seconds": 1.6,
+    "log": "/content/rcdp_paper1_audit/logs/RCDP_ADVERSARIAL_TRANSPORT_20261118.lean.log",
+    "axiom_output_present": true,
+    "mathematical_correspondence": "NOT ESTABLISHED"
+  },
+  {
+    "file": "RCDP_Paper.lean",
+    "sha256": "b6603fd5dc8af5d0dd1dc6dc428901f8a447a6121fdfb2296a792c1eb6ac33c6",
+    "compilation": "PASS",
+    "exit_code": 0,
+    "seconds": 1.6,
+    "log": "/content/rcdp_paper1_audit/logs/RCDP_Paper.lean.log",
+    "axiom_output_present": true,
+    "mathematical_correspondence": "NOT ESTABLISHED"
+  },
+  {
+    "file": "RCDP_THEOREM1_MINMAX_UNIVERSAL.lean",
+    "sha256": "3b94a4da3bfcbf9143d4165388fb02be7e0e9353bb1869086c156bca299f16ef",
+    "compilation": "PASS",
+    "exit_code": 0,
+    "seconds": 165.9,
+    "log": "/content/rcdp_paper1_audit/logs/RCDP_THEOREM1_MINMAX_UNIVERSAL.lean.log",
+    "axiom_output_present": true,
+    "mathematical_correspondence": "NOT ESTABLISHED"
+  },
+  {
+    "file": "RCDP_UniversalMinimality.lean",
+    "sha256": "b3c9e45490dcb0b791c0425334dd34dd59d05cfdf528b01f24054039b08a3a17",
+    "compilation": "PASS",
+    "exit_code": 0,
+    "seconds": 4.1,
+    "log": "/content/rcdp_paper1_audit/logs/RCDP_UniversalMinimality.lean.log",
+    "axiom_output_present": true,
+    "mathematical_correspondence": "NOT ESTABLISHED"
+  }
+]

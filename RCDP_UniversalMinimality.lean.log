@@ -1,0 +1,10 @@
+$ /root/.elan/bin/lake env lean RCDP_UniversalMinimality.lean
+'RCDP.exact_necessary' does not depend on any axioms
+'RCDP.exact_of_kernel' does not depend on any axioms
+'RCDP.univMinimal_iff_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RCDP.rcdp_universal_semantic_minimality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Toy.fst_universally_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Toy.id_not_parsimonious' depends on axioms: [propext]
+'Toy.const_not_exact' depends on axioms: [propext]
+
+EXIT: 0

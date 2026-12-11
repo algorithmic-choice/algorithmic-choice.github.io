@@ -1,0 +1,7 @@
+source,compilation,sha256,axiom_log,correspondence
+RCDP_ADVERSARIAL_TRANSPORT_20261118.lean,PASS,bc8b517e3c25865d475dca6b37940103579f2d569b172db2c2b58273ebd8d8b1,verification/logs/RCDP_ADVERSARIAL_TRANSPORT_20261118.lean.log,NOT ESTABLISHED (exhaustive)
+RCDP_Paper.lean,PASS,b6603fd5dc8af5d0dd1dc6dc428901f8a447a6121fdfb2296a792c1eb6ac33c6,verification/logs/RCDP_Paper.lean.log,NOT ESTABLISHED (exhaustive)
+RCDP_THEOREM1_MINMAX_UNIVERSAL.lean,PASS,3b94a4da3bfcbf9143d4165388fb02be7e0e9353bb1869086c156bca299f16ef,verification/logs/RCDP_THEOREM1_MINMAX_UNIVERSAL.lean.log,NOT ESTABLISHED (exhaustive)
+RCDP_UniversalMinimality.lean,PASS,b3c9e45490dcb0b791c0425334dd34dd59d05cfdf528b01f24054039b08a3a17,verification/logs/RCDP_UniversalMinimality.lean.log,NOT ESTABLISHED (exhaustive)
+Historical observational collision,NOT EXECUTED,,,SOURCE MISSING
+Historical binary minimax,NOT EXECUTED,,,SOURCE MISSING
