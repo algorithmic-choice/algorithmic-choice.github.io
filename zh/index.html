@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
 
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>算法选择——数学基础与人类判断</title>
+<title>算法选择——数学基础与人类判断 - Nuño Valenzuela</title>
 <meta content="Nuño Valenzuela Alonso" name="author"/>
 <meta content="算法选择究竟证明了什么？Nuño Valenzuela Alonso 关于算法选择、已证偏好、计算证据、形式化验证与人工智能治理的研究。" name="description"/>
 <style id="rcdp-master-css">:root{--violet-dark:#39254F;--violet:#72539C;--violet-hover:#533578;--violet-muted:#765C91;--lavender:#F1EBF7;--lavender-light:#F9F7FC;--lavender-border:#DDD0EB;--text:#33283D;--muted:#655671;--white:#FFFFFF;}
@@ -382,19 +383,12 @@ section[id^="chapter-"] > .rcdp-chapter-heading > *{grid-column:2}
 }
 
 /* Chinese presentation labels; original chapter identifiers remain unchanged. */
-section#chapter-01 > .rcdp-chapter-heading::before{content:"一"!important;}
-section#chapter-02 > .rcdp-chapter-heading::before{content:"二"!important;}
-section#chapter-03 > .rcdp-chapter-heading::before{content:"三"!important;}
-section#chapter-04 > .rcdp-chapter-heading::before{content:"四"!important;}
-section#chapter-05 > .rcdp-chapter-heading::before{content:"五"!important;}
-section#chapter-06 > .rcdp-chapter-heading::before{content:"六"!important;}
-section#chapter-07 > .rcdp-chapter-heading::before{content:"七"!important;}
-section#chapter-08 > .rcdp-chapter-heading::before{content:"八"!important;}
-section#chapter-09 > .rcdp-chapter-heading::before{content:"九"!important;}
 @media(max-width:700px){section[id^="chapter-"] > .rcdp-chapter-heading::before{font-size:3.6rem!important}}
 .author{text-align:center!important;margin-left:auto!important;margin-right:auto!important;}
 .author strong{display:block;text-align:center!important;}
 .rcdp-identity-footer > span:first-child{text-align:center;}
+
+section[id^="chapter-"] > .rcdp-chapter-heading::before{content:attr(data-chapter)!important;font-family:Georgia,"Times New Roman",serif!important;color:#9B7EB4!important;opacity:1!important;min-width:2ch!important;line-height:1!important;}
 </style>
 <script id="rcdp-v22-meditations-schema" type="application/ld+json">{
   "@context": "https://schema.org",
@@ -499,7 +493,8 @@ section#chapter-09 > .rcdp-chapter-heading::before{content:"九"!important;}
 <a class="button secondary" href="https://www.researchgate.net/publication/416881019_What_Does_an_Algorithmic_Choice_Demonstrate" rel="noopener noreferrer" target="_blank">在 ResearchGate 查看出版物</a>
 <p class="metadata">Zenodo 为本文提供永久开放获取记录，包括其 DOI、出版详情与存缴文件。本文也可通过 PhilArchive 和 ResearchGate 获取。</p>
 <h3>全文</h3>
-<iframe class="viewer" id="viewer" loading="lazy" src="./What_Does_an_Algorithmic_Choice_Demonstrate_nuno_valenzuela_doi_10.5281zenodo_23647211.pdf" title="What Does an Algorithmic Choice Demonstrate? Scientific Paper">
+<p style="text-align:center;margin:1rem auto;max-width:65ch">若 PDF 无法显示，请访问 <a href="https://zenodo.org/records/23647211" target="_blank" rel="noopener noreferrer">Zenodo 原始出版记录</a> 获取文档。</p>
+<iframe class="viewer" id="viewer" loading="lazy" src="https://algorithmic-choice.github.io/What_Does_an_Algorithmic_Choice_Demonstrate_nuno_valenzuela_doi_10.5281zenodo_23647211.pdf" title="What Does an Algorithmic Choice Demonstrate? Scientific Paper">
 </iframe>
 <p class="metadata">如果嵌入式 PDF 查看器不可用，请使用上方的 PDF 链接打开文档。</p>
 </section></section><section class="rcdp-academic-chapter" id="findings"><h2 class="rcdp-chapter-heading rcdp-auxiliary-heading">主要发现</h2><section class="rcdp-academic-chapter" id="index-findings"><p>仅凭选择并不蕴涵已证偏好。在指定的 MIN/MAX（最小值／最大值）假设下，部分证据可以确立严格比较。观测碰撞限制精确重构。证书迁移需要独立的语义支撑。</p></section><figure id="six-dimensions" style="max-width:460px;margin:2rem auto"><svg aria-labelledby="six-title six-desc" role="img" style="width:100%;height:auto" viewbox="0 0 650 690" xmlns="http://www.w3.org/2000/svg"><title id="six-title">算法选择——数学基础与人类判断</title><desc id="six-desc">六个不同的问题以虚线连接，虚线不表示逻辑蕴涵。</desc><rect fill="#f3eff6" height="92" rx="8" stroke="#9475b0" stroke-width="1.5" width="626" x="12" y="10"></rect><text fill="#7954a1" font-size="20" font-weight="bold" x="35" y="45">01</text><text fill="#222" font-size="23" font-weight="bold" x="85" y="45">算法选择</text><text fill="#222" font-size="19" x="85" y="75">系统选择了什么？</text><path d="M325 102v20" stroke="#9475b0" stroke-dasharray="4 4"></path><rect fill="#f3eff6" height="92" rx="8" stroke="#9475b0" stroke-width="1.5" width="626" x="12" y="122"></rect><text fill="#7954a1" font-size="20" font-weight="bold" x="35" y="157">02</text><text fill="#222" font-size="23" font-weight="bold" x="85" y="157">语义确定性</text><text fill="#222" font-size="19" x="85" y="187">证据确立了什么？</text><path d="M325 214v20" stroke="#9475b0" stroke-dasharray="4 4"></path><rect fill="#f3eff6" height="92" rx="8" stroke="#9475b0" stroke-width="1.5" width="626" x="12" y="234"></rect><text fill="#7954a1" font-size="20" font-weight="bold" x="35" y="269">03</text><text fill="#222" font-size="23" font-weight="bold" x="85" y="269">形式认证</text><text fill="#222" font-size="19" x="85" y="299">验证了什么？</text><path d="M325 326v20" stroke="#9475b0" stroke-dasharray="4 4"></path><rect fill="#f3eff6" height="92" rx="8" stroke="#9475b0" stroke-width="1.5" width="626" x="12" y="346"></rect><text fill="#7954a1" font-size="20" font-weight="bold" x="35" y="381">04</text><text fill="#222" font-size="23" font-weight="bold" x="85" y="381">外部保真性</text><text fill="#222" font-size="19" x="85" y="411">它是否指称真实系统？</text><path d="M325 438v20" stroke="#9475b0" stroke-dasharray="4 4"></path><rect fill="#f3eff6" height="92" rx="8" stroke="#9475b0" stroke-width="1.5" width="626" x="12" y="458"></rect><text fill="#7954a1" font-size="20" font-weight="bold" x="35" y="493">05</text><text fill="#222" font-size="23" font-weight="bold" x="85" y="493">人类授权</text><text fill="#222" font-size="19" x="85" y="523">谁可以授权该行动？</text><path d="M325 550v20" stroke="#9475b0" stroke-dasharray="4 4"></path><rect fill="#f3eff6" height="92" rx="8" stroke="#9475b0" stroke-width="1.5" width="626" x="12" y="570"></rect><text fill="#7954a1" font-size="20" font-weight="bold" x="35" y="605">06</text><text fill="#222" font-size="23" font-weight="bold" x="85" y="605">道德正当性</text><text fill="#222" font-size="19" x="85" y="635">该决策是否具有规范正当性？</text></svg><figcaption>RC–DP 的六个维度。在它们之间推进需要额外的论证；它们并不构成自动蕴涵的链条。</figcaption></figure></section><section class="rcdp-academic-chapter" data-rcdp-role="thematic-navigation-container" id="questions"><h2 class="rcdp-chapter-heading rcdp-auxiliary-heading">研究问题</h2><section class="rcdp-academic-chapter" id="chapter-02"><h2 class="rcdp-chapter-heading" data-chapter="02">为什么人工智能系统的选择不构成优越性的证明？</h2><div class="rcdp-chapter-orientation"><strong>科学问题</strong><span>为什么仅凭选择无法确立比较优越性？</span></div><p>算法选择与比较优越性之间的关系从根本上说是一个逻辑蕴涵问题。</p><p>观察到某个计算过程选择了一个备选方案，确立了关于该过程执行的一个事实。它未必确立该过程评估了每一个相关竞争方案、比较已得到裁决，或者可采纳证据支持所选备选方案的优越性。</p><p>这一区分可以通过一个形式反例模型来考察。</p><p>RC–DP 的基础结果确立了存在这样一个模型：其中某个备选方案被选中，但相对于参考备选方案的已证偏好并不成立。</p><p>该反例模型足以反驳所提出的从选择到已证偏好的普遍蕴涵。</p><p>然而，其结论必须得到精确解读。它并未确立所有算法选择都缺乏正当性，也不蕴涵所选备选方案在客观上是更差的。</p><p>相反，它表明单凭选择的发生不足以确立更强的证据主张。</p><p>这一结果推动了对比较结论在何种条件下变得正当的更广泛考察。核心问题涉及可采纳证据的存在、比较的裁决、全局偏好主张的范围，以及计算行为与该过程可用信息之间的关系。</p><p>下文将通过不同的数学表述及其相应的哲学解读来考察这些问题。</p><section id="research-questions">
