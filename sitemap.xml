@@ -1,120 +1,148 @@
-This XML file does not appear to have any style information associated with it. The document tree is shown below.
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url>
-<loc>https://algorithmic-choice.github.io/An_Empirical_Demonstration_of_the_Limits_of_Algorithmic_Selection-experimental-evidence.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/An_Empirical_Demonstration_of_the_Limits_of_Algorithmic_Selection-scientific-results.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/An_Empirical_Demonstration_of_the_Limits_of_Algorithmic_Selection.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/formal-verification.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/formal-verification.md</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/index.md</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/logico-philosophicus.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/PAPER1_LEAN_VERIFICATION_REPORT.md</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/RC%E2%80%93DP_logic_philosophy_appendix.md</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/README.md</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/sitemap.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/tractatus.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/What_does_a_computation_actually_prove.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/es/biblioteca-investigacion.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/es/demostraciones-lean.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/es/filosofia.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/es/formulas.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/es/index.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/es/reglamento-ia-ue.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/es/teoria-matematica.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/es/tractatus.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/ru/dokazatelstva-lean.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/ru/filosofiya.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/ru/formuly.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/ru/index.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/ru/matematicheskaya-teoriya.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/ru/nauchnaya-biblioteka.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/ru/ob-akte-es-ob-ii.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/ru/tractatus.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/tractatus/index.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/zh/gongshi.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/zh/guanyu-oumeng-rengong-zhineng-faan.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/zh/index.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/zh/lean-zhengming.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/zh/shuxue-lilun.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/zh/tractatus.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/zh/yanjiu-wenku.html</loc>
-</url>
-<url>
-<loc>https://algorithmic-choice.github.io/zh/zhexue.html</loc>
-</url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/An_Empirical_Demonstration_of_the_Limits_of_Algorithmic_Selection-experimental-evidence.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/An_Empirical_Demonstration_of_the_Limits_of_Algorithmic_Selection-scientific-results.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/An_Empirical_Demonstration_of_the_Limits_of_Algorithmic_Selection.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/formal-verification.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/logico-philosophicus.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/sitemap.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/tractatus.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/What_does_a_computation_actually_prove.html</loc>
+  </url>
+
+  <!-- VERSION ESPANOLA -->
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/es/biblioteca-investigacion.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/es/demostraciones-lean.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/es/filosofia.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/es/formulas.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/es/index.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/es/reglamento-ia-ue.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/es/teoria-matematica.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/es/tractatus.html</loc>
+  </url>
+
+  <!-- VERSION RUSA -->
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/ru/dokazatelstva-lean.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/ru/filosofiya.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/ru/formuly.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/ru/index.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/ru/matematicheskaya-teoriya.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/ru/nauchnaya-biblioteka.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/ru/ob-akte-es-ob-ii.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/ru/tractatus.html</loc>
+  </url>
+
+  <!-- VERSION CHINA -->
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/zh/gongshi.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/zh/guanyu-oumeng-rengong-zhineng-faan.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/zh/index.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/zh/lean-zhengming.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/zh/shuxue-lilun.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/zh/tractatus.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/zh/yanjiu-wenku.html</loc>
+  </url>
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/zh/zhexue.html</loc>
+  </url>
+
+  <!-- OTRAS PAGINAS -->
+
+  <url>
+    <loc>https://algorithmic-choice.github.io/tractatus/index.html</loc>
+  </url>
+
 </urlset>
